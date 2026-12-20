@@ -235,6 +235,17 @@ every Monday by the weekly recalibration job, so its `_meta` block
 that date — not the 2023–26 default fit described above. The `_meta.note`
 field says the same thing in-file.
 
+**The season in progress comes from FPL.** openfootball is a volunteer
+mirror and can stall: in 2026/27 it stopped at matchday 6 and the weekly
+job refitted on the same 60 matches for nine weeks. The job now fills
+every finished result from the official FPL fixtures feed
+(`tools/fpl_results.py`, with Gameweek Edge's proxy of the same API as a
+fallback), FPL winning wherever the two disagree. It then **fails instead
+of committing** if the feed cannot be read, an FPL result matches no
+fixture, or the newest result is more than 21 days old while the season is
+under way. A red run in the Actions tab, and GitHub's failure email, is the
+alarm; nothing stale reaches `model.json`.
+
 ## Web dashboard
 
 `streamlit run dashboard.py` (after `pip install streamlit`) opens an

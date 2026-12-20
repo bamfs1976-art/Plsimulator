@@ -188,6 +188,23 @@ def main():
         # three completed seasons instead.
         print(f"{seasons[-1]} not available yet ({exc}); falling back")
         seasons = [season_string(int(s.split('-')[0]) - 1) for s in seasons]
+    else:
+        # openfootball's season file is a volunteer mirror and stalled at
+        # matchday 6 in 2026/27, so fill every finished result from the
+        # official FPL feed, then refuse to commit a refit on stale data.
+        # A failed run is the alarm: GitHub emails the owner, and
+        # nothing stale is pushed to the apps that read model.json.
+        from tools import fpl_results
+        try:
+            summary = fpl_results.patch_season_file(seasons[-1])
+        except Exception as exc:  # noqa: BLE001
+            print(f"fpl results: feed failed: {exc}")
+            summary = None
+        problems = fpl_results.check_fresh(summary)
+        if problems:
+            for p in problems:
+                print(f"::error::Stale results: {p}")
+            sys.exit(1)
 
     # Refresh team-xG files (best effort - a vaastav outage must not
     # break the weekly refit; the fit falls back to goals-only).
