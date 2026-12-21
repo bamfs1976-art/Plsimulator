@@ -31,6 +31,28 @@ TEAMS = [(1, "Coventry"), (2, "Newcastle"), (3, "Everton"), (4, "Chelsea"),
          (5, "Brighton"), (6, "Crystal Palace")]
 BOOT = {"teams": [{"id": i, "name": n} for i, n in TEAMS]}
 
+# A small, self-contained season file for the patch/freshness tests. It must
+# not read the real season file: the weekly job rewrites that file with the
+# live results before the test step runs, so any test coupled to its contents
+# (or to today's date) breaks the moment the season moves on. Matchday 6 is
+# played; matchday 7 is still scoreless so a feed can backfill it.
+SEASON_FIXTURE = """= English Premier League 2026/27
+
+▪ Matchday 6
+  Mon Oct 12 2026
+    20:00  Coventry City FC        v Newcastle United FC     4-1 (1-0)
+  Sun Oct 18 2026
+    14:00  Arsenal FC              v Everton FC              2-1
+    16:30  Liverpool FC            v Chelsea FC              1-1
+    16:30  Tottenham Hotspur FC    v Sunderland AFC          3-0
+
+
+▪ Matchday 7
+  Sat Oct 17 2026
+    12:30  Everton FC              v Chelsea FC
+           Tottenham Hotspur FC    v Coventry City FC
+"""
+
 
 def fx(h, a, hg, ag, day="2026-10-17", finished=True):
     return {"team_h": h, "team_a": a, "team_h_score": hg, "team_a_score": ag,
@@ -86,9 +108,10 @@ class MergeTest(unittest.TestCase):
 class PatchAndFreshnessTest(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.mkdtemp()
-        shutil.copy(REAL, self.dir)
-        with open(REAL, encoding="utf-8") as fh:
-            self.before = list(cal.parse_matches(fh.read(), SEASON))
+        path = os.path.join(self.dir, f"{SEASON}-{cal.DIVISION_FILES[1]}")
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(SEASON_FIXTURE)
+        self.before = list(cal.parse_matches(SEASON_FIXTURE, SEASON))
 
     def tearDown(self):
         shutil.rmtree(self.dir)
