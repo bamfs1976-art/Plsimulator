@@ -1,167 +1,167 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-21",
  "season": "2026-27",
  "model": "poisson+dc",
  "fixtures": [
   {
-   "md": 7,
-   "home": "Everton",
-   "away": "Chelsea",
-   "ph": 0.3738,
-   "pd": 0.271,
-   "pa": 0.3552
-  },
-  {
-   "md": 7,
-   "home": "Fulham",
-   "away": "Hull City",
-   "ph": 0.5808,
-   "pd": 0.2458,
-   "pa": 0.1733
-  },
-  {
-   "md": 7,
-   "home": "Manchester City",
-   "away": "Ipswich Town",
-   "ph": 0.7597,
-   "pd": 0.1535,
-   "pa": 0.0868
-  },
-  {
-   "md": 7,
-   "home": "Brentford",
-   "away": "Liverpool",
-   "ph": 0.4257,
-   "pd": 0.2538,
-   "pa": 0.3205
-  },
-  {
-   "md": 7,
-   "home": "Newcastle United",
-   "away": "Aston Villa",
-   "ph": 0.4821,
-   "pd": 0.2461,
-   "pa": 0.2718
-  },
-  {
-   "md": 7,
-   "home": "Bournemouth",
-   "away": "Sunderland",
-   "ph": 0.5129,
-   "pd": 0.2667,
-   "pa": 0.2205
-  },
-  {
-   "md": 7,
+   "md": 16,
    "home": "Leeds United",
-   "away": "Manchester United",
-   "ph": 0.4367,
-   "pd": 0.2711,
-   "pa": 0.2921
-  },
-  {
-   "md": 7,
-   "home": "Brighton",
-   "away": "Crystal Palace",
-   "ph": 0.5605,
-   "pd": 0.2363,
-   "pa": 0.2031
-  },
-  {
-   "md": 7,
-   "home": "Nottingham Forest",
-   "away": "Arsenal",
-   "ph": 0.1987,
-   "pd": 0.2905,
-   "pa": 0.5108
-  },
-  {
-   "md": 7,
-   "home": "Tottenham Hotspur",
-   "away": "Coventry City",
-   "ph": 0.4365,
-   "pd": 0.2779,
-   "pa": 0.2856
-  },
-  {
-   "md": 8,
-   "home": "Ipswich Town",
-   "away": "Nottingham Forest",
-   "ph": 0.29,
-   "pd": 0.2693,
-   "pa": 0.4406
-  },
-  {
-   "md": 8,
-   "home": "Aston Villa",
-   "away": "Manchester City",
-   "ph": 0.2547,
-   "pd": 0.2502,
-   "pa": 0.4951
-  },
-  {
-   "md": 8,
-   "home": "Arsenal",
-   "away": "Everton",
-   "ph": 0.6059,
-   "pd": 0.2529,
-   "pa": 0.1412
-  },
-  {
-   "md": 8,
-   "home": "Coventry City",
    "away": "Fulham",
-   "ph": 0.3899,
-   "pd": 0.284,
-   "pa": 0.3261
+   "ph": 0.504,
+   "pd": 0.2857,
+   "pa": 0.2103
   },
   {
-   "md": 8,
-   "home": "Chelsea",
-   "away": "Tottenham Hotspur",
-   "ph": 0.5808,
-   "pd": 0.2277,
-   "pa": 0.1915
+   "md": 16,
+   "home": "Brighton",
+   "away": "Ipswich Town",
+   "ph": 0.7049,
+   "pd": 0.1846,
+   "pa": 0.1105
   },
   {
-   "md": 8,
-   "home": "Liverpool",
-   "away": "Brighton",
-   "ph": 0.3879,
-   "pd": 0.261,
-   "pa": 0.3511
+   "md": 16,
+   "home": "Nottingham Forest",
+   "away": "Everton",
+   "ph": 0.4064,
+   "pd": 0.3063,
+   "pa": 0.2873
   },
   {
-   "md": 8,
-   "home": "Crystal Palace",
+   "md": 16,
+   "home": "Brentford",
    "away": "Newcastle United",
-   "ph": 0.43,
-   "pd": 0.2602,
-   "pa": 0.3098
+   "ph": 0.5407,
+   "pd": 0.2422,
+   "pa": 0.2171
   },
   {
-   "md": 8,
-   "home": "Manchester United",
-   "away": "Bournemouth",
-   "ph": 0.4766,
-   "pd": 0.2441,
-   "pa": 0.2793
+   "md": 16,
+   "home": "Manchester City",
+   "away": "Hull City",
+   "ph": 0.6967,
+   "pd": 0.1902,
+   "pa": 0.113
   },
   {
-   "md": 8,
-   "home": "Hull City",
-   "away": "Brentford",
-   "ph": 0.2078,
-   "pd": 0.2529,
-   "pa": 0.5394
-  },
-  {
-   "md": 8,
+   "md": 16,
    "home": "Sunderland",
+   "away": "Crystal Palace",
+   "ph": 0.3683,
+   "pd": 0.2907,
+   "pa": 0.341
+  },
+  {
+   "md": 16,
+   "home": "Bournemouth",
+   "away": "Coventry City",
+   "ph": 0.6016,
+   "pd": 0.2217,
+   "pa": 0.1767
+  },
+  {
+   "md": 16,
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "ph": 0.6825,
+   "pd": 0.2007,
+   "pa": 0.1168
+  },
+  {
+   "md": 16,
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "ph": 0.5401,
+   "pd": 0.2614,
+   "pa": 0.1985
+  },
+  {
+   "md": 16,
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "ph": 0.4545,
+   "pd": 0.2318,
+   "pa": 0.3137
+  },
+  {
+   "md": 17,
+   "home": "Aston Villa",
    "away": "Leeds United",
-   "ph": 0.2826,
-   "pd": 0.3089,
-   "pa": 0.4085
+   "ph": 0.4101,
+   "pd": 0.284,
+   "pa": 0.3059
+  },
+  {
+   "md": 17,
+   "home": "Everton",
+   "away": "Sunderland",
+   "ph": 0.4713,
+   "pd": 0.299,
+   "pa": 0.2297
+  },
+  {
+   "md": 17,
+   "home": "Fulham",
+   "away": "Brighton",
+   "ph": 0.2867,
+   "pd": 0.2975,
+   "pa": 0.4158
+  },
+  {
+   "md": 17,
+   "home": "Tottenham Hotspur",
+   "away": "Bournemouth",
+   "ph": 0.3389,
+   "pd": 0.277,
+   "pa": 0.3842
+  },
+  {
+   "md": 17,
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "ph": 0.2023,
+   "pd": 0.2377,
+   "pa": 0.56
+  },
+  {
+   "md": 17,
+   "home": "Hull City",
+   "away": "Liverpool",
+   "ph": 0.2167,
+   "pd": 0.2627,
+   "pa": 0.5206
+  },
+  {
+   "md": 17,
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "ph": 0.3221,
+   "pd": 0.2546,
+   "pa": 0.4233
+  },
+  {
+   "md": 17,
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "ph": 0.2633,
+   "pd": 0.222,
+   "pa": 0.5147
+  },
+  {
+   "md": 17,
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "ph": 0.4403,
+   "pd": 0.2597,
+   "pa": 0.3
+  },
+  {
+   "md": 17,
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "ph": 0.181,
+   "pd": 0.2449,
+   "pa": 0.5741
   }
  ]
 }
