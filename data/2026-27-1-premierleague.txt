@@ -238,16 +238,16 @@
 
 ▪ Matchday 16
   Sat Dec 19
-    15:00  Leeds United FC         v Fulham FC
-           Brighton & Hove Albion FC v Ipswich Town FC
-           Nottingham Forest FC    v Everton FC
-           Brentford FC            v Newcastle United FC
-           Manchester City FC      v Hull City AFC
-           Sunderland AFC          v Crystal Palace FC
-           AFC Bournemouth         v Coventry City FC
-           Arsenal FC              v Manchester United FC
-           Liverpool FC            v Tottenham Hotspur FC
-           Chelsea FC              v Aston Villa FC
+    15:00  Leeds United FC         v Fulham FC  3-0
+           Brighton & Hove Albion FC v Ipswich Town FC  4-0
+           Nottingham Forest FC    v Everton FC  2-1
+           Brentford FC            v Newcastle United FC  1-4
+           Manchester City FC      v Hull City AFC  2-1
+           Sunderland AFC          v Crystal Palace FC  2-2
+           AFC Bournemouth         v Coventry City FC  1-1
+           Arsenal FC              v Manchester United FC  3-2
+           Liverpool FC            v Tottenham Hotspur FC  2-1
+           Chelsea FC              v Aston Villa FC  0-2
 
 
 ▪ Matchday 17
