@@ -25,7 +25,7 @@ A Python engine using only the standard library (`plsim/`), and a static web pag
 
 - A robot refits the ratings on Mondays at 06:00 UTC. Matches played since then aren't in the ratings.
 - In 2026/27 the results feed stalled at matchday 6 for nine weeks and nobody was told. Check freshness before you trust any output.
-- A run can succeed and still miss the weekend just played. The run on 21 December 2026 has no matchday 16 results.
+- A run can succeed and still miss the weekend just played. The run on 21 December 2026 skipped all of matchday 16, because it waited for FPL to settle bonus points. Fixed on 24 December.
 - The weekly job must fail when results are stale. Never loosen that check to turn a run green.
 - Never fill a gap with an invented result.
 - Don't hand-edit `model.json`, `teams_calibrated.json` or `clubs/`. Scripts write them.
