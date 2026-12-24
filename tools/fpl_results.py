@@ -81,6 +81,42 @@ _LINE_RE = re.compile(
 # longest international break is about 16 days) before the job fails.
 MAX_RESULT_GAP_DAYS = 21
 
+# A match is over about two hours after kick-off. One that kicked off longer
+# ago than this and still has no final score is a missing result.
+OVERDUE_HOURS = 4
+
+
+def fixture_over(f):
+    """Has this match been played to a finish?
+
+    FPL says so in two stages. ``finished_provisional`` flips at the final
+    whistle; ``finished`` flips only once bonus points and the gameweek data
+    are settled, which can be days later. Waiting for the second made the
+    21 December 2026 run miss a whole weekend that had been played. A score
+    FPL later changes is corrected by the next run, because FPL always wins.
+    """
+    return bool(f.get("finished") or f.get("finished_provisional"))
+
+
+def overdue_fixtures(fixtures, now):
+    """Fixtures that kicked off over OVERDUE_HOURS ago with no final score.
+
+    A postponed match has no kick-off time, or a later one, so it is not
+    reported.
+    """
+    late = []
+    for f in fixtures:
+        ko = f.get("kickoff_time")
+        if not ko:
+            continue
+        started = datetime.datetime.fromisoformat(ko.replace("Z", "+00:00"))
+        has_score = (f.get("team_h_score") is not None
+                     and f.get("team_a_score") is not None)
+        if (now - started > datetime.timedelta(hours=OVERDUE_HOURS)
+                and not (fixture_over(f) and has_score)):
+            late.append(f)
+    return late
+
 
 def fetch_json(path, bases=FPL_BASES, timeout=60):
     """GET ``path`` from the first FPL base that answers; raise if none do."""
@@ -99,7 +135,7 @@ def fetch_json(path, bases=FPL_BASES, timeout=60):
 def finished_results(bootstrap, fixtures):
     """{(home, away): (hg, ag, kickoff_date)} in openfootball names.
 
-    Only fixtures FPL marks finished with both scores present. Raises on a
+    Only fixtures that are over (see fixture_over) with both scores. Raises on a
     club name with no mapping, because silently dropping a club's results
     is exactly the failure this module exists to stop.
     """
@@ -111,7 +147,7 @@ def finished_results(bootstrap, fixtures):
         names[t["id"]] = of
     out = {}
     for f in fixtures:
-        if not f.get("finished"):
+        if not fixture_over(f):
             continue
         hg, ag = f.get("team_h_score"), f.get("team_a_score")
         if hg is None or ag is None:
@@ -158,7 +194,8 @@ def merge_into_text(text, results):
     return "\n".join(lines), filled, corrected, unmatched
 
 
-def patch_season_file(season, cache_dir="data", bootstrap=None, fixtures=None):
+def patch_season_file(season, cache_dir="data", bootstrap=None, fixtures=None,
+                      now=None):
     """Fill the season's top-flight file from FPL. Returns a summary dict."""
     path = os.path.join(cache_dir, f"{season}-{cal.DIVISION_FILES[1]}")
     with open(path, encoding="utf-8") as fh:
@@ -174,10 +211,15 @@ def patch_season_file(season, cache_dir="data", bootstrap=None, fixtures=None):
             fh.write(new_text)
     played = sum(1 for _ in cal.parse_matches(new_text, season))
     latest = max((d for _h, _a, d in results.values() if d), default=None)
-    unfinished = sum(1 for f in fixtures if not f.get("finished"))
+    unfinished = sum(1 for f in fixtures if not fixture_over(f))
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    short = {t["id"]: t["name"] for t in bootstrap.get("teams", [])}
+    overdue = [f"{short[f['team_h']]} v {short[f['team_a']]} "
+               f"({f['kickoff_time'][:10]})"
+               for f in overdue_fixtures(fixtures, now)]
     summary = {"fpl_finished": len(results), "fpl_unfinished": unfinished,
                "filled": filled,
-               "corrected": corrected, "unmatched": unmatched,
+               "corrected": corrected, "unmatched": unmatched, "overdue": overdue,
                "played_in_file": played, "latest_result": latest}
     print(f"fpl results: {len(results)} finished on FPL, {filled} filled, "
           f"{corrected} corrected, {len(unmatched)} unmatched, "
@@ -199,6 +241,10 @@ def check_fresh(summary, today=None, season_live=None):
         pairs = ", ".join(f"{h} v {a}" for h, a in summary["unmatched"][:5])
         problems.append(f"{len(summary['unmatched'])} FPL results match no "
                         f"fixture in the season file ({pairs})")
+    overdue = summary.get("overdue", [])
+    if overdue:
+        problems.append(f"{len(overdue)} matches have kicked off but have no "
+                        f"final score ({', '.join(overdue[:5])})")
     if summary["played_in_file"] < summary["fpl_finished"]:
         problems.append(f"season file holds {summary['played_in_file']} "
                         f"results but FPL has {summary['fpl_finished']} finished")

@@ -54,9 +54,16 @@ SEASON_FIXTURE = """= English Premier League 2026/27
 """
 
 
-def fx(h, a, hg, ag, day="2026-10-17", finished=True):
+def fx(h, a, hg, ag, day="2026-10-17", finished=True, provisional=None):
     return {"team_h": h, "team_a": a, "team_h_score": hg, "team_a_score": ag,
-            "finished": finished, "kickoff_time": day + "T11:30:00Z"}
+            "finished": finished,
+            "finished_provisional": finished if provisional is None else provisional,
+            "kickoff_time": day + "T11:30:00Z"}
+
+
+def at(day, hour=12):
+    y, m, d = (int(x) for x in day.split("-"))
+    return datetime.datetime(y, m, d, hour, tzinfo=datetime.timezone.utc)
 
 
 class MergeTest(unittest.TestCase):
@@ -90,6 +97,21 @@ class MergeTest(unittest.TestCase):
         res = fr.finished_results(BOOT, [fx(3, 4, None, None, finished=False),
                                          fx(5, 6, 1, 1, finished=False)])
         self.assertEqual(res, {})
+
+    def test_a_match_over_but_not_yet_settled_counts(self):
+        """The 21 December 2026 fault: a full weekend played, finished=False."""
+        res = fr.finished_results(BOOT, [fx(3, 4, 1, 2, finished=False,
+                                            provisional=True)])
+        self.assertEqual(res[("Everton FC", "Chelsea FC")][:2], (1, 2))
+
+    def test_a_match_in_play_does_not_count(self):
+        live = fx(3, 4, 1, 0, finished=False)
+        self.assertEqual(fr.finished_results(BOOT, [live]), {})
+
+    def test_a_feed_without_the_provisional_flag_still_works(self):
+        old = fx(3, 4, 1, 2)
+        del old["finished_provisional"]
+        self.assertEqual(len(fr.finished_results(BOOT, [old])), 1)
 
     def test_an_unknown_fpl_club_is_an_error_not_a_silent_drop(self):
         with self.assertRaises(KeyError):
@@ -146,6 +168,32 @@ class PatchAndFreshnessTest(unittest.TestCase):
         problems = fr.check_fresh(s, today=datetime.date(2026, 12, 21))
         self.assertEqual(len(problems), 1)
         self.assertIn("days ago", problems[0])
+
+    def _late(self, day, now, **kw):
+        boot, fixtures = self._feed([])
+        ids = {t["name"]: t["id"] for t in boot["teams"]}
+        f = fx(ids["Everton"], ids["Chelsea"], kw.pop("hg", None),
+               kw.pop("ag", None), day or "2026-10-20", **kw)
+        if day is None:
+            f["kickoff_time"] = None
+        s = fr.patch_season_file(SEASON, cache_dir=self.dir, bootstrap=boot,
+                                 fixtures=fixtures + [f], now=now)
+        return fr.check_fresh(s, today=now.date())
+
+    def test_a_played_match_with_no_final_score_fails_within_days(self):
+        problems = self._late("2026-10-20", at("2026-10-21"), finished=False)
+        self.assertEqual(len(problems), 1)
+        self.assertIn("Everton v Chelsea (2026-10-20)", problems[0])
+
+    def test_a_finished_match_without_a_score_fails(self):
+        self.assertEqual(len(self._late("2026-10-20", at("2026-10-21"))), 1)
+
+    def test_a_match_still_in_play_is_not_a_fault(self):
+        self.assertEqual(self._late("2026-10-20", at("2026-10-20", 13),
+                                    finished=False, hg=1, ag=0), [])
+
+    def test_a_postponed_match_is_not_a_fault(self):
+        self.assertEqual(self._late(None, at("2026-10-21"), finished=False), [])
 
     def test_an_unreadable_feed_fails_the_check(self):
         self.assertTrue(fr.check_fresh(None))

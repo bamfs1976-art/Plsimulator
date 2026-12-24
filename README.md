@@ -242,8 +242,11 @@ every finished result from the official FPL fixtures feed
 (`tools/fpl_results.py`, with Gameweek Edge's proxy of the same API as a
 fallback), FPL winning wherever the two disagree. It then **fails instead
 of committing** if the feed cannot be read, an FPL result matches no
-fixture, or the newest result is more than 21 days old while the season is
-under way. A red run in the Actions tab, and GitHub's failure email, is the
+fixture, a match kicked off more than four hours ago and still has no final
+score, or the newest result is more than 21 days old while the season is
+under way. A match counts from the final whistle (`finished_provisional`),
+not from the day FPL settles its bonus points (`finished`): waiting for the
+second made the 21 December 2026 run miss all of matchday 16. A red run in the Actions tab, and GitHub's failure email, is the
 alarm; nothing stale reaches `model.json`.
 
 ## Web dashboard
