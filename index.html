@@ -281,6 +281,49 @@
     box-shadow: 0 10px 34px rgba(0,0,0,.22);
   }
   .info-pop[hidden] { display: none; }
+  /* Finishing-position curves: one row per club, one shared 1st-20th axis.
+     Rows are HTML so names stay readable on a phone; only the curve is SVG. */
+  .fin-head { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 6px; }
+  .fin-head .charttitle { margin: 0; }
+  .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: var(--surface); color: var(--text-2); font: inherit; font-size: 13px; padding: 8px 14px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--surface-2); color: var(--text-1); font-weight: 600; }
+  .seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .fin-row { display: grid; grid-template-columns: 24px 158px minmax(0, 1fr) 92px; column-gap: 12px; align-items: stretch; border-bottom: 1px solid var(--border); }
+  .fin-row > * { align-self: center; }
+  .fin-row .fin-plot { align-self: stretch; }
+  .fin-n { color: var(--text-3); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; }
+  .fin-club { border: 0; background: none; padding: 8px 0; font: inherit; font-size: 14px; font-weight: 600; color: inherit; text-align: left; cursor: pointer; line-height: 1.2; }
+  @media (hover: hover) { .fin-club:hover { color: var(--accent); } }
+  .fin-club:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  .fin-plot { position: relative; height: 42px; touch-action: pan-y; cursor: crosshair;
+    background:
+      linear-gradient(90deg, color-mix(in srgb, var(--series-2) 9%, transparent) 25%, transparent 25%, transparent 85%, color-mix(in srgb, var(--danger) 9%, transparent) 85%); }
+  .fin-plot:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .fin-plot svg { position: absolute; inset: 6px 0 0; width: 100%; height: calc(100% - 6px); display: block; overflow: visible; }
+  .fin-plot .area { fill: var(--series-1); fill-opacity: .22; }
+  .fin-plot .line { fill: none; stroke: var(--series-1); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+  .fin-dot { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--series-1); box-shadow: 0 0 0 2px var(--surface); pointer-events: none; }
+  .fin-cross { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--text-2); pointer-events: none; }
+  .fin-cross[hidden] { display: none; }
+  .fin-mode { font-size: 14px; font-weight: 600; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .fin-mode span { color: var(--text-2); font-weight: 400; }
+  .fin-row.on .fin-mode { color: var(--accent); }
+  .fin-axis { border-bottom-color: var(--text-3); font-size: 12px; color: var(--text-2); }
+  .fin-axis > :last-child { text-align: right; }
+  .fin-ticks { position: relative; height: 24px; }
+  .fin-ticks span { position: absolute; bottom: 3px; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+  .fin-key { display: flex; gap: 6px 18px; flex-wrap: wrap; margin: 10px 0 0; font-size: 13px; color: var(--text-2); }
+  .fin-key i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; margin-right: 6px; }
+  .fin-key .k-ucl { background: color-mix(in srgb, var(--series-2) 30%, transparent); }
+  .fin-key .k-rel { background: color-mix(in srgb, var(--danger) 30%, transparent); }
+  @media (max-width: 660px) {
+    .fin-row { grid-template-columns: 18px 88px minmax(0, 1fr) 68px; column-gap: 7px; }
+    .fin-club { font-size: 13px; padding: 6px 0; }
+    .fin-club .dot { display: none; }
+    .fin-mode { font-size: 13px; }
+    .fin-plot { height: 44px; }
+  }
   /* Compact club cards — the standings below the md breakpoint */
   .mc-cards { display: none; }
   .mc-card {
@@ -925,6 +968,82 @@ function heatmap(order, posPct, title) {
   return svg;
 }
 
+/* ---------------- finishing-position curves ---------------- */
+let FIN = null;          // { order, posPct } from the latest run
+let finView = "curves";  // "curves" or "grid"; survives re-runs
+function ordinal(k) {
+  const t = k % 100;
+  return k + (t > 10 && t < 14 ? "th" : ["th", "st", "nd", "rd"][k % 10] || "th");
+}
+function finPct(v) { return v > 0 && v < 1 ? "<1%" : Math.round(v) + "%"; }
+/* Position k sits in the middle of the k-th of 20 equal columns, so the
+   curves, the axis, the shaded zones and the pointer all share one scale. */
+const finX = i => (i + 0.5) * 5;
+function finishCurves(order, posPct) {
+  let html = `<div class="fin-row fin-axis"><span></span><span>Club</span><div class="fin-ticks" aria-hidden="true">` +
+    [1, 5, 10, 15, 20].map(k => `<span style="left:${finX(k - 1)}%">${k}</span>`).join("") +
+    `</div><span>Most likely</span></div>`;
+  order.forEach((t, r) => {
+    const p = posPct[t], max = Math.max(...p), mode = p.indexOf(max);
+    const pts = p.map((v, i) => `${finX(i)},${(100 - 100 * v / max).toFixed(2)}`).join(" L");
+    html += `<div class="fin-row" data-team="${esc(t)}"><span class="fin-n">${r + 1}</span>` +
+      `<button type="button" class="fin-club">${clubDot(t)}${esc(t)}</button>` +
+      `<div class="fin-plot" tabindex="0" role="slider" aria-label="${esc(t)}, chance of each finishing position" ` +
+      `aria-valuemin="1" aria-valuemax="20" aria-valuenow="${mode + 1}" aria-valuetext="${ordinal(mode + 1)}, ${finPct(max)}">` +
+      `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">` +
+      `<path class="area" d="M${finX(0)},100 L${pts} L${finX(19)},100 Z"/><path class="line" d="M${pts}"/></svg>` +
+      `<span class="fin-cross" hidden></span><span class="fin-dot" style="left:${finX(mode)}%;top:6px"></span></div>` +
+      `<div class="fin-mode">${ordinal(mode + 1)} <span>${finPct(max)}</span></div></div>`;
+  });
+  return html + `<div class="fin-key"><span><i class="k-ucl"></i>Champions League places (top 5)</span>` +
+    `<span><i class="k-rel"></i>Relegation places</span></div>` +
+    `<p class="note" style="margin-top:8px">Ordered by average finish. A narrow peak means the model is fairly sure. ` +
+    `A wide hump means the season is still open. Every curve is stretched to the same height, so compare shapes, not heights. ` +
+    `Move along a curve to read each position. Tap a club name for its full outlook.</p>`;
+}
+function renderFinish() {
+  const el = document.getElementById("mc-finish");
+  if (!el || !FIN) return;
+  const { order, posPct } = FIN;
+  el.innerHTML = `<div class="fin-head"><p class="charttitle">Where could each club finish?</p>` +
+    `<div class="seg" role="group" aria-label="Chart view">` +
+    `<button type="button" data-v="curves" aria-pressed="${finView === "curves"}">Curves</button>` +
+    `<button type="button" data-v="grid" aria-pressed="${finView === "grid"}">Grid</button></div></div>` +
+    (finView === "curves" ? finishCurves(order, posPct)
+      : `<div class="scroll">${heatmap(order, posPct, "Chance of each finishing position")}</div>`);
+  el.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+    finView = b.dataset.v; renderFinish();
+    el.querySelector(`.seg button[data-v="${finView}"]`).focus();
+  }));
+  el.querySelectorAll(".fin-row[data-team]").forEach(row => {
+    const team = row.dataset.team, p = posPct[team], max = Math.max(...p), mode = p.indexOf(max);
+    const plot = row.querySelector(".fin-plot"), dot = row.querySelector(".fin-dot"),
+      cross = row.querySelector(".fin-cross"), out = row.querySelector(".fin-mode");
+    let at = mode;
+    const show = (i, active) => {
+      at = Math.max(0, Math.min(19, i));
+      const h = plot.clientHeight - 6;
+      dot.style.left = cross.style.left = finX(at) + "%";
+      dot.style.top = (6 + h * (1 - p[at] / max)) + "px";
+      cross.hidden = !active; row.classList.toggle("on", active);
+      out.innerHTML = `${ordinal(at + 1)} <span>${finPct(p[at])}</span>`;
+      plot.setAttribute("aria-valuenow", at + 1);
+      plot.setAttribute("aria-valuetext", `${ordinal(at + 1)}, ${finPct(p[at])}`);
+    };
+    const fromX = e => { const b = plot.getBoundingClientRect(); show(Math.floor((e.clientX - b.left) / b.width * 20), true); };
+    plot.addEventListener("pointermove", fromX);
+    plot.addEventListener("pointerdown", fromX);
+    ["pointerleave", "pointercancel", "blur"].forEach(ev => plot.addEventListener(ev, () => show(mode, false)));
+    plot.addEventListener("keydown", e => {
+      const to = { ArrowLeft: at - 1, ArrowDown: at - 1, ArrowRight: at + 1, ArrowUp: at + 1, Home: 0, End: 19 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault(); show(to, true);
+    });
+    row.querySelector(".fin-club").addEventListener("click", () => openTeam(team));
+  });
+  markScrollables(el);
+}
+
 /* ---------------- Monte Carlo ---------------- */
 let mcRunning = false;
 document.getElementById("run-mc").onclick = () => {
@@ -1008,6 +1127,7 @@ function renderMC(names, posCounts, ptsSum, n, pinned) {
     `<p class="note" style="margin-top:8px">${pinned
       ? `Conditioned on the season so far: the ${pinned} played result${pinned === 1 ? "" : "s"} are locked in and only the remaining ${380 - pinned} fixtures are simulated. `
       : ""}Europe % = a top-7 finish (UCL top 5, Europa 6th, Conference 7th — before domestic-cup routes). Tap any club for its full outlook: European breakdown, position odds, points range and fixture forecast.</p>`;
+  html += `<section class="block" id="mc-finish"></section>`;
   /* Projected final table: same run, framed as the expected-points table. */
   const mlPos = t => posCounts[t].indexOf(Math.max(...posCounts[t])) + 1;
   const projOrder = [...names].sort((a, b) => ptsSum[b] - ptsSum[a] || avgPos(a) - avgPos(b));
@@ -1034,9 +1154,10 @@ function renderMC(names, posCounts, ptsSum, n, pinned) {
   const posPct = {};
   names.forEach(t => posPct[t] = posCounts[t].map(c => 100 * c / n));
   html += raceChart();
-  html += `<section class="block">${heatmap(order, posPct, "Finishing position distribution")}</section>`;
   document.getElementById("mc-out").innerHTML = html;
+  FIN = { order: [...names].sort((a, b) => avgPos(a) - avgPos(b)), posPct };
   renderStandings();
+  renderFinish();
   document.querySelectorAll("#mc-out tr.clickable").forEach(tr => {
     if (tr.closest("#mc-standings")) return;   // standings rows bound in renderStandings
     tr.addEventListener("click", () => openTeam(tr.dataset.team));
