@@ -196,6 +196,35 @@ setting; 5 is the default because going lower adds little and does
 slightly worse than 5 on the most recent season, while 5 keeps some
 protection for clubs with little data.
 
+**penaltyblog's goal models: tested, not adopted (December 2026).**
+[penaltyblog](https://github.com/martineastwood/penaltyblog) 1.14.0 (MIT)
+offers ready-made goal models. We compared them with the production
+settings (250-day half-life, shrink 5, xG blend) over all 1,140 matches of
+2023/24 to 2025/26. Every model used the same walk-forward cut-offs,
+training matches and date decay. The pass mark, written first, was a 95%
+interval wholly below zero with no season worse. The secondary models got a
+98.75% interval, because there were four of them.
+
+| Model | RPS | Difference from production | Interval |
+|---|---|---|---|
+| **Production** | **0.2011** | n/a | n/a |
+| penaltyblog Dixon-Coles (main candidate) | 0.2016 | +0.0005 | −0.0013 to +0.0023 |
+| penaltyblog Poisson | 0.2017 | +0.0006 | −0.0017 to +0.0029 |
+| penaltyblog bivariate Poisson | 0.2017 | +0.0006 | −0.0018 to +0.0030 |
+| penaltyblog negative binomial | 0.2017 | +0.0006 | −0.0016 to +0.0029 |
+| 50/50 blend of production and Dixon-Coles | 0.2011 | −0.0001 | −0.0012 to +0.0011 |
+
+Every result is "unclear", so nothing changed. Dixon-Coles beat production
+in 2023/24 (0.1903 v 0.1915) and lost in 2024/25 (0.2011 v 0.2001) and
+2025/26 (0.2135 v 0.2118). penaltyblog's models only accept whole goals, so
+they can't use the xG blend. That blend matters: production without xG
+scored 0.2022, which is worse by 0.0011 (95% interval 0.0002 to 0.0019).
+
+Two limits. Some production settings were tuned on these same seasons,
+which gives production a small advantage. The Bayesian and Weibull models,
+the FPL squad optimiser and 2026/27 matches were not tested. The test
+script is not in this repo.
+
 ## Calibrating ratings from real results
 
 `python3 -m plsim calibrate` fits all three rating columns from actual
