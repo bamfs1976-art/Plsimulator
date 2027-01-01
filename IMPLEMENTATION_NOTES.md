@@ -108,7 +108,15 @@ The page now shares Gameweek Edge's look. Home answers the season on one page: t
 - **No model change.** With the same seed, all 20 clubs' position counts, points totals and points spread match the old page exactly over 10,000 seasons.
 - **Home and Table read the same run**, so they can't disagree.
 - **Next matchday** comes from `fixture_dates`, which the page didn't use before. Matches played since the Monday job are counted and named as missing.
-- **Movement and the title race chart are worked out in the page** from results. They no longer use `odds_history`: `tools/snapshot_history.py` simulates from matchday 1 and ignores points already won, so on 28 December it had Hull at 44.6% to go down against 2.8% in the table. That script is unchanged and still feeds Gameweek Edge. Fixing it needs the owner's yes.
+- **Movement and the title race chart are worked out in the page** from results. They no longer use `odds_history`: `tools/snapshot_history.py` simulates from matchday 1 and ignores points already won, so on 28 December it had Hull at 44.6% to go down against 2.8% in the table. Fixed the same day, below.
 - **The default share card** now reads `stakes`, which does count results.
 - **The font is served from here.** Google Fonts no longer sees visitors' addresses.
 - Club pages are restyled in `tools/build_clubs.py`. Their JSON is unchanged.
+
+## Weekly odds history counts results (1 January 2027)
+
+`tools/snapshot_history.py` never passed the played results to the simulation. It now does, as `stakes` always has. Gameweek Edge reads the latest entry for its Season odds page.
+
+- **Pass mark, set first:** every club's title, top-four and relegation chance within 3 points of `stakes`. The old script failed. The new one passes. `tests/test_snapshot_history.py` keeps checking it.
+- **A result that matches no fixture now stops the run** instead of being dropped.
+- **Older entries are untouched.** They ignore points already won, so the first new entry will look like a jump.
