@@ -738,104 +738,104 @@
   "date": "2026-08-24",
   "clubs": {
    "Arsenal": {
-    "title": 39.92,
-    "top4": 82.06,
-    "rel": 0.0
+    "title": 42.31,
+    "top4": 85.2,
+    "rel": 0.01
    },
    "Manchester City": {
-    "title": 28.05,
-    "top4": 74.11,
-    "rel": 0.09
+    "title": 29.98,
+    "top4": 78.1,
+    "rel": 0.04
    },
    "Liverpool": {
-    "title": 8.56,
-    "top4": 43.14,
-    "rel": 0.58
+    "title": 7.67,
+    "top4": 41.78,
+    "rel": 0.56
    },
    "Manchester United": {
-    "title": 3.06,
-    "top4": 24.38,
-    "rel": 1.99
+    "title": 1.8,
+    "top4": 18.08,
+    "rel": 2.99
    },
    "Chelsea": {
-    "title": 3.22,
-    "top4": 23.16,
-    "rel": 2.08
+    "title": 2.68,
+    "top4": 23.61,
+    "rel": 2.23
    },
    "Aston Villa": {
-    "title": 2.0,
-    "top4": 17.49,
-    "rel": 3.35
+    "title": 0.94,
+    "top4": 12.84,
+    "rel": 4.98
    },
    "Newcastle United": {
-    "title": 2.85,
-    "top4": 22.17,
-    "rel": 2.32
+    "title": 1.96,
+    "top4": 19.15,
+    "rel": 2.55
    },
    "Tottenham Hotspur": {
-    "title": 0.09,
-    "top4": 2.49,
-    "rel": 20.06
+    "title": 0.07,
+    "top4": 1.67,
+    "rel": 22.99
    },
    "Crystal Palace": {
-    "title": 0.38,
-    "top4": 6.3,
-    "rel": 10.99
+    "title": 0.25,
+    "top4": 4.31,
+    "rel": 13.66
    },
    "Brighton": {
-    "title": 2.43,
-    "top4": 19.75,
-    "rel": 2.64
+    "title": 2.87,
+    "top4": 25.34,
+    "rel": 1.89
    },
    "Nottingham Forest": {
-    "title": 0.44,
-    "top4": 6.69,
-    "rel": 9.54
+    "title": 0.27,
+    "top4": 4.63,
+    "rel": 12.34
    },
    "Bournemouth": {
-    "title": 2.7,
-    "top4": 21.67,
-    "rel": 2.77
+    "title": 1.57,
+    "top4": 17.74,
+    "rel": 3.41
    },
    "Brentford": {
-    "title": 3.42,
-    "top4": 25.79,
-    "rel": 1.91
+    "title": 4.35,
+    "top4": 30.3,
+    "rel": 1.13
    },
    "Fulham": {
-    "title": 0.79,
-    "top4": 7.67,
-    "rel": 8.48
+    "title": 0.63,
+    "top4": 7.53,
+    "rel": 8.72
    },
    "Everton": {
-    "title": 0.74,
-    "top4": 7.91,
-    "rel": 7.98
+    "title": 0.81,
+    "top4": 10.24,
+    "rel": 5.2
    },
    "Sunderland": {
-    "title": 0.04,
-    "top4": 0.84,
-    "rel": 37.06
+    "title": 0.01,
+    "top4": 0.4,
+    "rel": 43.34
    },
    "Leeds United": {
-    "title": 1.28,
-    "top4": 13.25,
-    "rel": 4.64
+    "title": 1.8,
+    "top4": 18.04,
+    "rel": 2.6
    },
    "Coventry City": {
-    "title": 0.02,
-    "top4": 0.88,
-    "rel": 37.5
+    "title": 0.01,
+    "top4": 0.66,
+    "rel": 40.73
    },
    "Ipswich Town": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 55.55
+    "title": 0.02,
+    "top4": 0.37,
+    "rel": 45.51
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.02,
-    "rel": 90.47
+    "top4": 0.01,
+    "rel": 85.12
    }
   }
  },
@@ -843,104 +843,104 @@
   "date": "2026-08-30",
   "clubs": {
    "Arsenal": {
-    "title": 38.24,
-    "top4": 81.32,
+    "title": 37.42,
+    "top4": 83.52,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 28.6,
-    "top4": 74.1,
-    "rel": 0.11
+    "title": 36.91,
+    "top4": 83.12,
+    "rel": 0.01
    },
    "Liverpool": {
-    "title": 8.56,
-    "top4": 43.24,
-    "rel": 0.65
+    "title": 5.14,
+    "top4": 37.39,
+    "rel": 0.66
    },
    "Manchester United": {
-    "title": 3.01,
-    "top4": 23.46,
-    "rel": 2.17
+    "title": 1.34,
+    "top4": 16.53,
+    "rel": 3.35
    },
    "Chelsea": {
-    "title": 3.67,
-    "top4": 25.35,
-    "rel": 1.9
+    "title": 3.98,
+    "top4": 31.08,
+    "rel": 1.21
    },
    "Aston Villa": {
-    "title": 1.28,
-    "top4": 12.14,
-    "rel": 5.52
+    "title": 0.58,
+    "top4": 8.7,
+    "rel": 6.24
    },
    "Newcastle United": {
-    "title": 2.76,
-    "top4": 21.98,
-    "rel": 2.35
+    "title": 2.86,
+    "top4": 24.56,
+    "rel": 1.29
    },
    "Tottenham Hotspur": {
-    "title": 0.18,
-    "top4": 2.36,
-    "rel": 21.49
+    "title": 0.04,
+    "top4": 1.04,
+    "rel": 28.61
    },
    "Crystal Palace": {
-    "title": 0.37,
-    "top4": 5.84,
-    "rel": 11.6
+    "title": 0.11,
+    "top4": 2.77,
+    "rel": 17.16
    },
    "Brighton": {
-    "title": 4.24,
-    "top4": 28.16,
-    "rel": 1.65
+    "title": 4.03,
+    "top4": 31.66,
+    "rel": 0.9
    },
    "Nottingham Forest": {
-    "title": 0.57,
-    "top4": 6.34,
-    "rel": 10.11
+    "title": 0.24,
+    "top4": 4.07,
+    "rel": 12.21
    },
    "Bournemouth": {
-    "title": 2.63,
-    "top4": 20.82,
-    "rel": 2.94
+    "title": 1.17,
+    "top4": 15.06,
+    "rel": 3.41
    },
    "Brentford": {
-    "title": 3.13,
-    "top4": 24.37,
-    "rel": 1.97
+    "title": 3.59,
+    "top4": 29.01,
+    "rel": 1.13
    },
    "Fulham": {
-    "title": 0.68,
-    "top4": 7.34,
-    "rel": 9.41
+    "title": 0.26,
+    "top4": 4.75,
+    "rel": 12.03
    },
    "Everton": {
-    "title": 0.69,
-    "top4": 7.92,
-    "rel": 8.76
+    "title": 0.58,
+    "top4": 9.26,
+    "rel": 5.53
    },
    "Sunderland": {
-    "title": 0.03,
-    "top4": 0.82,
-    "rel": 37.13
+    "title": 0.0,
+    "top4": 0.32,
+    "rel": 40.95
    },
    "Leeds United": {
-    "title": 1.31,
-    "top4": 13.22,
-    "rel": 4.46
+    "title": 1.75,
+    "top4": 16.38,
+    "rel": 2.59
    },
    "Coventry City": {
-    "title": 0.04,
-    "top4": 0.89,
-    "rel": 34.71
+    "title": 0.0,
+    "top4": 0.32,
+    "rel": 45.87
    },
    "Ipswich Town": {
-    "title": 0.01,
-    "top4": 0.32,
-    "rel": 53.29
+    "title": 0.0,
+    "top4": 0.42,
+    "rel": 42.38
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 89.78
+    "top4": 0.04,
+    "rel": 74.47
    }
   }
  },
@@ -948,104 +948,104 @@
   "date": "2026-08-31",
   "clubs": {
    "Arsenal": {
-    "title": 38.24,
-    "top4": 81.32,
-    "rel": 0.0
+    "title": 38.58,
+    "top4": 84.36,
+    "rel": 0.04
    },
    "Manchester City": {
-    "title": 28.6,
-    "top4": 74.1,
-    "rel": 0.11
+    "title": 35.24,
+    "top4": 83.29,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 8.56,
-    "top4": 43.24,
-    "rel": 0.65
+    "title": 5.7,
+    "top4": 37.87,
+    "rel": 0.81
    },
    "Manchester United": {
-    "title": 3.01,
-    "top4": 23.46,
-    "rel": 2.17
+    "title": 1.84,
+    "top4": 19.36,
+    "rel": 2.07
    },
    "Chelsea": {
-    "title": 3.67,
-    "top4": 25.35,
-    "rel": 1.9
+    "title": 5.49,
+    "top4": 37.44,
+    "rel": 0.54
    },
    "Aston Villa": {
-    "title": 1.28,
-    "top4": 12.14,
-    "rel": 5.52
+    "title": 0.7,
+    "top4": 8.46,
+    "rel": 6.9
    },
    "Newcastle United": {
-    "title": 2.76,
-    "top4": 21.98,
-    "rel": 2.35
+    "title": 2.85,
+    "top4": 24.37,
+    "rel": 1.24
    },
    "Tottenham Hotspur": {
-    "title": 0.18,
-    "top4": 2.36,
-    "rel": 21.49
+    "title": 0.06,
+    "top4": 1.02,
+    "rel": 28.7
    },
    "Crystal Palace": {
-    "title": 0.37,
-    "top4": 5.84,
-    "rel": 11.6
+    "title": 0.1,
+    "top4": 2.44,
+    "rel": 16.95
    },
    "Brighton": {
-    "title": 4.24,
-    "top4": 28.16,
-    "rel": 1.65
+    "title": 2.86,
+    "top4": 26.82,
+    "rel": 1.19
    },
    "Nottingham Forest": {
-    "title": 0.57,
-    "top4": 6.34,
-    "rel": 10.11
+    "title": 0.2,
+    "top4": 3.98,
+    "rel": 12.05
    },
    "Bournemouth": {
-    "title": 2.63,
-    "top4": 20.82,
-    "rel": 2.94
+    "title": 1.0,
+    "top4": 14.89,
+    "rel": 3.3
    },
    "Brentford": {
-    "title": 3.13,
-    "top4": 24.37,
-    "rel": 1.97
+    "title": 3.32,
+    "top4": 27.47,
+    "rel": 1.14
    },
    "Fulham": {
-    "title": 0.68,
-    "top4": 7.34,
-    "rel": 9.41
+    "title": 0.09,
+    "top4": 3.01,
+    "rel": 14.76
    },
    "Everton": {
-    "title": 0.69,
-    "top4": 7.92,
-    "rel": 8.76
+    "title": 0.67,
+    "top4": 8.65,
+    "rel": 5.71
    },
    "Sunderland": {
-    "title": 0.03,
-    "top4": 0.82,
-    "rel": 37.13
+    "title": 0.02,
+    "top4": 0.64,
+    "rel": 33.54
    },
    "Leeds United": {
-    "title": 1.31,
-    "top4": 13.22,
-    "rel": 4.46
+    "title": 1.26,
+    "top4": 15.14,
+    "rel": 3.27
    },
    "Coventry City": {
-    "title": 0.04,
-    "top4": 0.89,
-    "rel": 34.71
+    "title": 0.0,
+    "top4": 0.41,
+    "rel": 46.37
    },
    "Ipswich Town": {
     "title": 0.01,
-    "top4": 0.32,
-    "rel": 53.29
+    "top4": 0.34,
+    "rel": 46.93
    },
    "Hull City": {
-    "title": 0.0,
-    "top4": 0.01,
-    "rel": 89.78
+    "title": 0.01,
+    "top4": 0.04,
+    "rel": 74.49
    }
   }
  },
@@ -1053,104 +1053,104 @@
   "date": "2026-09-07",
   "clubs": {
    "Arsenal": {
-    "title": 36.81,
-    "top4": 81.15,
+    "title": 45.55,
+    "top4": 91.4,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 32.03,
-    "top4": 77.62,
-    "rel": 0.03
+    "title": 37.05,
+    "top4": 88.43,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 7.41,
-    "top4": 41.22,
-    "rel": 0.56
+    "title": 4.92,
+    "top4": 41.48,
+    "rel": 0.29
    },
    "Manchester United": {
-    "title": 3.55,
-    "top4": 28.02,
-    "rel": 1.39
+    "title": 1.54,
+    "top4": 21.89,
+    "rel": 1.21
    },
    "Chelsea": {
-    "title": 4.04,
-    "top4": 28.63,
-    "rel": 1.46
+    "title": 3.61,
+    "top4": 36.95,
+    "rel": 0.5
    },
    "Aston Villa": {
-    "title": 1.01,
-    "top4": 10.52,
-    "rel": 5.92
+    "title": 0.13,
+    "top4": 4.57,
+    "rel": 9.06
    },
    "Newcastle United": {
-    "title": 3.1,
-    "top4": 24.53,
-    "rel": 1.78
+    "title": 1.59,
+    "top4": 23.55,
+    "rel": 0.93
    },
    "Tottenham Hotspur": {
-    "title": 0.06,
-    "top4": 1.76,
-    "rel": 25.39
+    "title": 0.01,
+    "top4": 0.6,
+    "rel": 31.8
    },
    "Crystal Palace": {
-    "title": 0.18,
-    "top4": 4.03,
-    "rel": 13.75
+    "title": 0.16,
+    "top4": 3.27,
+    "rel": 12.98
    },
    "Brighton": {
-    "title": 3.61,
-    "top4": 25.53,
-    "rel": 1.68
+    "title": 1.57,
+    "top4": 22.64,
+    "rel": 1.38
    },
    "Nottingham Forest": {
-    "title": 0.47,
-    "top4": 6.54,
-    "rel": 8.58
+    "title": 0.12,
+    "top4": 3.41,
+    "rel": 10.87
    },
    "Bournemouth": {
-    "title": 2.08,
-    "top4": 18.92,
-    "rel": 2.82
+    "title": 0.67,
+    "top4": 12.92,
+    "rel": 2.99
    },
    "Brentford": {
-    "title": 3.23,
-    "top4": 23.93,
-    "rel": 1.89
+    "title": 1.77,
+    "top4": 23.6,
+    "rel": 1.15
    },
    "Fulham": {
-    "title": 0.47,
-    "top4": 5.91,
-    "rel": 10.12
+    "title": 0.06,
+    "top4": 1.46,
+    "rel": 19.63
    },
    "Everton": {
-    "title": 0.65,
-    "top4": 7.6,
-    "rel": 7.85
+    "title": 0.38,
+    "top4": 8.38,
+    "rel": 4.89
    },
    "Sunderland": {
-    "title": 0.07,
-    "top4": 1.07,
-    "rel": 32.46
+    "title": 0.01,
+    "top4": 0.94,
+    "rel": 27.09
    },
    "Leeds United": {
-    "title": 1.2,
-    "top4": 12.18,
-    "rel": 4.78
+    "title": 0.86,
+    "top4": 14.17,
+    "rel": 2.74
    },
    "Coventry City": {
-    "title": 0.03,
-    "top4": 0.66,
-    "rel": 37.51
+    "title": 0.0,
+    "top4": 0.18,
+    "rel": 51.01
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.17,
-    "rel": 56.62
+    "top4": 0.15,
+    "rel": 54.4
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.01,
-    "rel": 85.41
+    "rel": 67.08
    }
   }
  },
@@ -1158,104 +1158,104 @@
   "date": "2026-09-14",
   "clubs": {
    "Arsenal": {
-    "title": 37.04,
-    "top4": 81.93,
-    "rel": 0.03
+    "title": 48.19,
+    "top4": 94.0,
+    "rel": 0.0
    },
    "Manchester City": {
-    "title": 30.66,
-    "top4": 76.38,
-    "rel": 0.02
+    "title": 40.26,
+    "top4": 91.99,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 8.36,
-    "top4": 43.62,
-    "rel": 0.43
+    "title": 3.22,
+    "top4": 40.88,
+    "rel": 0.34
    },
    "Manchester United": {
-    "title": 3.73,
-    "top4": 28.6,
-    "rel": 1.37
+    "title": 0.65,
+    "top4": 18.33,
+    "rel": 1.69
    },
    "Chelsea": {
-    "title": 4.09,
-    "top4": 28.68,
-    "rel": 1.43
+    "title": 2.0,
+    "top4": 32.07,
+    "rel": 0.6
    },
    "Aston Villa": {
-    "title": 0.74,
-    "top4": 9.46,
-    "rel": 6.9
+    "title": 0.01,
+    "top4": 2.48,
+    "rel": 14.11
    },
    "Newcastle United": {
-    "title": 3.68,
-    "top4": 24.04,
-    "rel": 2.01
+    "title": 1.44,
+    "top4": 25.33,
+    "rel": 1.17
    },
    "Tottenham Hotspur": {
-    "title": 0.09,
-    "top4": 1.84,
-    "rel": 25.58
+    "title": 0.0,
+    "top4": 0.52,
+    "rel": 34.46
    },
    "Crystal Palace": {
-    "title": 0.36,
-    "top4": 5.14,
-    "rel": 12.6
+    "title": 0.03,
+    "top4": 2.34,
+    "rel": 14.87
    },
    "Brighton": {
-    "title": 3.4,
-    "top4": 24.62,
-    "rel": 1.86
+    "title": 1.74,
+    "top4": 28.36,
+    "rel": 0.83
    },
    "Nottingham Forest": {
-    "title": 0.41,
-    "top4": 5.98,
-    "rel": 9.86
+    "title": 0.08,
+    "top4": 4.75,
+    "rel": 8.1
    },
    "Bournemouth": {
-    "title": 2.41,
-    "top4": 19.83,
-    "rel": 2.97
+    "title": 0.39,
+    "top4": 12.13,
+    "rel": 3.17
    },
    "Brentford": {
-    "title": 2.59,
-    "top4": 21.84,
-    "rel": 2.41
+    "title": 1.06,
+    "top4": 20.9,
+    "rel": 1.46
    },
    "Fulham": {
-    "title": 0.34,
-    "top4": 5.5,
-    "rel": 11.89
+    "title": 0.02,
+    "top4": 1.22,
+    "rel": 21.48
    },
    "Everton": {
-    "title": 0.66,
-    "top4": 7.37,
-    "rel": 7.86
+    "title": 0.27,
+    "top4": 8.25,
+    "rel": 5.07
    },
    "Sunderland": {
-    "title": 0.06,
-    "top4": 0.94,
-    "rel": 31.9
+    "title": 0.0,
+    "top4": 0.53,
+    "rel": 29.72
    },
    "Leeds United": {
-    "title": 1.32,
-    "top4": 13.12,
-    "rel": 4.89
+    "title": 0.64,
+    "top4": 15.44,
+    "rel": 2.63
    },
    "Coventry City": {
-    "title": 0.06,
-    "top4": 0.93,
-    "rel": 33.13
+    "title": 0.0,
+    "top4": 0.16,
+    "rel": 53.48
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.18,
-    "rel": 59.01
+    "top4": 0.27,
+    "rel": 44.79
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.0,
-    "rel": 83.85
+    "top4": 0.05,
+    "rel": 62.03
    }
   }
  },
@@ -1263,104 +1263,104 @@
   "date": "2026-09-21",
   "clubs": {
    "Arsenal": {
-    "title": 29.99,
-    "top4": 76.95,
-    "rel": 0.04
+    "title": 32.02,
+    "top4": 87.92,
+    "rel": 0.0
    },
    "Manchester City": {
-    "title": 35.02,
-    "top4": 78.63,
-    "rel": 0.02
+    "title": 50.7,
+    "top4": 93.9,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 8.04,
-    "top4": 41.6,
-    "rel": 0.42
+    "title": 4.24,
+    "top4": 44.76,
+    "rel": 0.15
    },
    "Manchester United": {
-    "title": 3.42,
-    "top4": 26.04,
-    "rel": 1.22
+    "title": 0.58,
+    "top4": 13.55,
+    "rel": 1.63
    },
    "Chelsea": {
-    "title": 2.26,
-    "top4": 20.38,
-    "rel": 2.34
+    "title": 1.02,
+    "top4": 17.87,
+    "rel": 1.03
    },
    "Aston Villa": {
-    "title": 0.71,
-    "top4": 9.57,
-    "rel": 6.26
+    "title": 0.08,
+    "top4": 3.48,
+    "rel": 8.48
    },
    "Newcastle United": {
-    "title": 2.33,
-    "top4": 18.28,
-    "rel": 2.8
+    "title": 0.69,
+    "top4": 15.88,
+    "rel": 1.51
    },
    "Tottenham Hotspur": {
-    "title": 0.08,
-    "top4": 1.17,
-    "rel": 26.05
+    "title": 0.0,
+    "top4": 0.18,
+    "rel": 40.95
    },
    "Crystal Palace": {
-    "title": 0.22,
-    "top4": 4.02,
-    "rel": 12.92
+    "title": 0.01,
+    "top4": 1.7,
+    "rel": 14.89
    },
    "Brighton": {
-    "title": 9.05,
-    "top4": 43.72,
-    "rel": 0.43
+    "title": 6.86,
+    "top4": 54.81,
+    "rel": 0.04
    },
    "Nottingham Forest": {
-    "title": 0.38,
-    "top4": 5.45,
-    "rel": 10.69
+    "title": 0.05,
+    "top4": 2.0,
+    "rel": 11.81
    },
    "Bournemouth": {
-    "title": 1.94,
-    "top4": 17.08,
-    "rel": 2.88
+    "title": 0.21,
+    "top4": 6.5,
+    "rel": 4.45
    },
    "Brentford": {
-    "title": 4.16,
-    "top4": 27.29,
-    "rel": 1.18
+    "title": 2.34,
+    "top4": 29.52,
+    "rel": 0.4
    },
    "Fulham": {
-    "title": 0.4,
-    "top4": 5.16,
-    "rel": 9.92
+    "title": 0.01,
+    "top4": 0.9,
+    "rel": 20.2
    },
    "Everton": {
-    "title": 0.43,
-    "top4": 6.89,
-    "rel": 7.36
+    "title": 0.23,
+    "top4": 7.98,
+    "rel": 3.18
    },
    "Sunderland": {
-    "title": 0.04,
-    "top4": 0.68,
-    "rel": 34.88
+    "title": 0.0,
+    "top4": 0.2,
+    "rel": 36.49
    },
    "Leeds United": {
-    "title": 1.52,
-    "top4": 16.3,
-    "rel": 3.19
+    "title": 0.96,
+    "top4": 18.55,
+    "rel": 0.73
    },
    "Coventry City": {
-    "title": 0.01,
-    "top4": 0.59,
-    "rel": 40.59
+    "title": 0.0,
+    "top4": 0.12,
+    "rel": 48.19
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.18,
-    "rel": 56.08
+    "top4": 0.17,
+    "rel": 45.87
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.02,
-    "rel": 80.73
+    "top4": 0.01,
+    "rel": 60.0
    }
   }
  },
@@ -1368,104 +1368,104 @@
   "date": "2026-09-28",
   "clubs": {
    "Arsenal": {
-    "title": 29.99,
-    "top4": 76.95,
-    "rel": 0.04
+    "title": 32.02,
+    "top4": 87.92,
+    "rel": 0.0
    },
    "Manchester City": {
-    "title": 35.02,
-    "top4": 78.63,
-    "rel": 0.02
+    "title": 50.7,
+    "top4": 93.9,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 8.04,
-    "top4": 41.6,
-    "rel": 0.42
+    "title": 4.24,
+    "top4": 44.76,
+    "rel": 0.15
    },
    "Manchester United": {
-    "title": 3.42,
-    "top4": 26.04,
-    "rel": 1.22
+    "title": 0.58,
+    "top4": 13.55,
+    "rel": 1.63
    },
    "Chelsea": {
-    "title": 2.26,
-    "top4": 20.38,
-    "rel": 2.34
+    "title": 1.02,
+    "top4": 17.87,
+    "rel": 1.03
    },
    "Aston Villa": {
-    "title": 0.71,
-    "top4": 9.57,
-    "rel": 6.26
+    "title": 0.08,
+    "top4": 3.48,
+    "rel": 8.48
    },
    "Newcastle United": {
-    "title": 2.33,
-    "top4": 18.28,
-    "rel": 2.8
+    "title": 0.69,
+    "top4": 15.88,
+    "rel": 1.51
    },
    "Tottenham Hotspur": {
-    "title": 0.08,
-    "top4": 1.17,
-    "rel": 26.05
+    "title": 0.0,
+    "top4": 0.18,
+    "rel": 40.95
    },
    "Crystal Palace": {
-    "title": 0.22,
-    "top4": 4.02,
-    "rel": 12.92
+    "title": 0.01,
+    "top4": 1.7,
+    "rel": 14.89
    },
    "Brighton": {
-    "title": 9.05,
-    "top4": 43.72,
-    "rel": 0.43
+    "title": 6.86,
+    "top4": 54.81,
+    "rel": 0.04
    },
    "Nottingham Forest": {
-    "title": 0.38,
-    "top4": 5.45,
-    "rel": 10.69
+    "title": 0.05,
+    "top4": 2.0,
+    "rel": 11.81
    },
    "Bournemouth": {
-    "title": 1.94,
-    "top4": 17.08,
-    "rel": 2.88
+    "title": 0.21,
+    "top4": 6.5,
+    "rel": 4.45
    },
    "Brentford": {
-    "title": 4.16,
-    "top4": 27.29,
-    "rel": 1.18
+    "title": 2.34,
+    "top4": 29.52,
+    "rel": 0.4
    },
    "Fulham": {
-    "title": 0.4,
-    "top4": 5.16,
-    "rel": 9.92
+    "title": 0.01,
+    "top4": 0.9,
+    "rel": 20.2
    },
    "Everton": {
-    "title": 0.43,
-    "top4": 6.89,
-    "rel": 7.36
+    "title": 0.23,
+    "top4": 7.98,
+    "rel": 3.18
    },
    "Sunderland": {
-    "title": 0.04,
-    "top4": 0.68,
-    "rel": 34.88
+    "title": 0.0,
+    "top4": 0.2,
+    "rel": 36.49
    },
    "Leeds United": {
-    "title": 1.52,
-    "top4": 16.3,
-    "rel": 3.19
+    "title": 0.96,
+    "top4": 18.55,
+    "rel": 0.73
    },
    "Coventry City": {
-    "title": 0.01,
-    "top4": 0.59,
-    "rel": 40.59
+    "title": 0.0,
+    "top4": 0.12,
+    "rel": 48.19
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.18,
-    "rel": 56.08
+    "top4": 0.17,
+    "rel": 45.87
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.02,
-    "rel": 80.73
+    "top4": 0.01,
+    "rel": 60.0
    }
   }
  },
@@ -1473,104 +1473,104 @@
   "date": "2026-10-03",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 36.73,
+    "top4": 94.82,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 52.32,
+    "top4": 96.91,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 3.12,
+    "top4": 49.64,
+    "rel": 0.01
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.24,
+    "top4": 11.54,
+    "rel": 0.73
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.48,
+    "top4": 15.49,
+    "rel": 0.42
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.01,
+    "top4": 2.29,
+    "rel": 5.31
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.22,
+    "top4": 11.93,
+    "rel": 0.91
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.06,
+    "rel": 39.82
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.01,
+    "top4": 0.78,
+    "rel": 11.51
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 5.16,
+    "top4": 59.38,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 1.65,
+    "rel": 6.9
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.08,
+    "top4": 6.33,
+    "rel": 2.03
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 1.14,
+    "top4": 27.54,
+    "rel": 0.19
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.01,
+    "top4": 0.42,
+    "rel": 16.75
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.1,
+    "top4": 5.61,
+    "rel": 1.76
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.08,
+    "rel": 35.09
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.38,
+    "top4": 15.48,
+    "rel": 0.42
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.04,
+    "rel": 52.83
    },
    "Ipswich Town": {
     "title": 0.0,
     "top4": 0.01,
-    "rel": 63.37
+    "rel": 53.69
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 71.63
    }
   }
  },
@@ -1578,104 +1578,104 @@
   "date": "2026-10-05",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 36.73,
+    "top4": 94.82,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 52.32,
+    "top4": 96.91,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 3.12,
+    "top4": 49.64,
+    "rel": 0.01
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.24,
+    "top4": 11.54,
+    "rel": 0.73
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.48,
+    "top4": 15.49,
+    "rel": 0.42
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.01,
+    "top4": 2.29,
+    "rel": 5.31
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.22,
+    "top4": 11.93,
+    "rel": 0.91
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.06,
+    "rel": 39.82
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.01,
+    "top4": 0.78,
+    "rel": 11.51
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 5.16,
+    "top4": 59.38,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 1.65,
+    "rel": 6.9
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.08,
+    "top4": 6.33,
+    "rel": 2.03
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 1.14,
+    "top4": 27.54,
+    "rel": 0.19
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.01,
+    "top4": 0.42,
+    "rel": 16.75
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.1,
+    "top4": 5.61,
+    "rel": 1.76
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.08,
+    "rel": 35.09
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.38,
+    "top4": 15.48,
+    "rel": 0.42
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.04,
+    "rel": 52.83
    },
    "Ipswich Town": {
     "title": 0.0,
     "top4": 0.01,
-    "rel": 63.37
+    "rel": 53.69
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 71.63
    }
   }
  },
@@ -1683,104 +1683,104 @@
   "date": "2026-10-12",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 35.18,
+    "top4": 95.73,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 57.06,
+    "top4": 98.13,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 1.58,
+    "top4": 41.7,
+    "rel": 0.05
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.1,
+    "top4": 9.71,
+    "rel": 0.96
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.32,
+    "top4": 21.06,
+    "rel": 0.18
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.0,
+    "top4": 2.13,
+    "rel": 5.92
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.1,
+    "top4": 12.13,
+    "rel": 0.88
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.07,
+    "rel": 39.11
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 1.42,
+    "rel": 7.59
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 4.76,
+    "top4": 66.92,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 1.0,
+    "rel": 9.21
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.08,
+    "top4": 4.72,
+    "rel": 2.71
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.64,
+    "top4": 26.69,
+    "rel": 0.2
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.24,
+    "rel": 22.69
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.03,
+    "top4": 4.31,
+    "rel": 2.23
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.04,
+    "rel": 40.18
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.15,
+    "top4": 13.9,
+    "rel": 0.56
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.03,
+    "rel": 52.5
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.07,
+    "rel": 42.52
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 72.51
    }
   }
  },
@@ -1788,104 +1788,104 @@
   "date": "2026-10-19",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 37.2,
+    "top4": 97.01,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 54.65,
+    "top4": 98.49,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 1.92,
+    "top4": 50.57,
+    "rel": 0.01
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
-   },
-   "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
+    "title": 0.04,
+    "top4": 8.22,
     "rel": 1.04
    },
+   "Chelsea": {
+    "title": 0.58,
+    "top4": 26.51,
+    "rel": 0.13
+   },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.01,
+    "top4": 3.12,
+    "rel": 3.26
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.0,
+    "top4": 4.69,
+    "rel": 1.98
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.06,
+    "rel": 39.66
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.88,
+    "rel": 9.89
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 5.24,
+    "top4": 72.14,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.58,
+    "rel": 11.05
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.03,
+    "top4": 5.3,
+    "rel": 2.02
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.31,
+    "top4": 19.39,
+    "rel": 0.27
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.27,
+    "rel": 17.83
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.0,
+    "top4": 2.19,
+    "rel": 3.04
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.05,
+    "rel": 46.46
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.02,
+    "top4": 10.42,
+    "rel": 0.41
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.07,
+    "rel": 42.19
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.04,
+    "rel": 44.6
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 76.16
    }
   }
  },
@@ -1893,104 +1893,104 @@
   "date": "2026-10-26",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 48.02,
+    "top4": 98.04,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 44.33,
+    "top4": 97.79,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 2.67,
+    "top4": 61.29,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.06,
+    "top4": 5.57,
+    "rel": 1.61
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.25,
+    "top4": 19.16,
+    "rel": 0.26
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.02,
+    "top4": 5.41,
+    "rel": 1.77
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.06,
+    "top4": 7.06,
+    "rel": 1.23
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.13,
+    "rel": 21.21
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.37,
+    "rel": 13.91
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 4.28,
+    "top4": 66.92,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.56,
+    "rel": 12.07
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.07,
+    "top4": 9.43,
+    "rel": 1.06
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.18,
+    "top4": 15.94,
+    "rel": 0.25
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.44,
+    "rel": 12.88
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.01,
+    "top4": 1.63,
+    "rel": 3.86
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.03,
+    "rel": 48.32
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.05,
+    "top4": 10.19,
+    "rel": 0.54
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.01,
+    "rel": 57.94
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.03,
+    "rel": 47.06
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 76.03
    }
   }
  },
@@ -1998,104 +1998,104 @@
   "date": "2026-11-02",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 59.65,
+    "top4": 98.81,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 31.6,
+    "top4": 96.13,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 1.64,
+    "top4": 52.78,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.01,
+    "top4": 3.25,
+    "rel": 2.29
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.3,
+    "top4": 23.47,
+    "rel": 0.13
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.02,
+    "top4": 3.74,
+    "rel": 2.1
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.02,
+    "top4": 6.5,
+    "rel": 1.13
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.3,
+    "rel": 13.42
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.2,
+    "rel": 17.7
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 6.29,
+    "top4": 75.94,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.27,
+    "rel": 15.82
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.13,
+    "top4": 10.6,
+    "rel": 0.41
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.3,
+    "top4": 19.4,
+    "rel": 0.16
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.27,
+    "rel": 11.58
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.01,
+    "top4": 1.9,
+    "rel": 3.89
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 56.63
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.03,
+    "top4": 6.43,
+    "rel": 0.88
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.01,
+    "rel": 47.68
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.0,
+    "rel": 48.49
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 77.69
    }
   }
  },
@@ -2103,104 +2103,104 @@
   "date": "2026-11-09",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 64.96,
+    "top4": 98.95,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 22.93,
+    "top4": 93.87,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 2.74,
+    "top4": 59.91,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.02,
+    "top4": 2.51,
+    "rel": 2.81
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.31,
+    "top4": 15.9,
+    "rel": 0.19
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.0,
+    "top4": 3.22,
+    "rel": 1.68
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.01,
+    "top4": 3.06,
+    "rel": 1.69
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.16,
+    "rel": 17.07
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.07,
+    "rel": 21.97
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 8.64,
+    "top4": 82.17,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.54,
+    "rel": 9.44
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.18,
+    "top4": 13.41,
+    "rel": 0.23
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.1,
+    "top4": 14.43,
+    "rel": 0.26
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.22,
+    "rel": 12.23
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.02,
+    "top4": 4.06,
+    "rel": 1.2
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 43.89
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.09,
+    "top4": 7.51,
+    "rel": 0.54
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.01,
+    "rel": 53.68
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.0,
+    "rel": 53.86
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 79.26
    }
   }
  },
@@ -2208,104 +2208,104 @@
   "date": "2026-11-16",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 64.96,
+    "top4": 98.95,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 22.93,
+    "top4": 93.87,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 2.74,
+    "top4": 59.91,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.02,
+    "top4": 2.51,
+    "rel": 2.81
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.31,
+    "top4": 15.9,
+    "rel": 0.19
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.0,
+    "top4": 3.22,
+    "rel": 1.68
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.01,
+    "top4": 3.06,
+    "rel": 1.69
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.16,
+    "rel": 17.07
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.07,
+    "rel": 21.97
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 8.64,
+    "top4": 82.17,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.54,
+    "rel": 9.44
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.18,
+    "top4": 13.41,
+    "rel": 0.23
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.1,
+    "top4": 14.43,
+    "rel": 0.26
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.22,
+    "rel": 12.23
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.02,
+    "top4": 4.06,
+    "rel": 1.2
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 43.89
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.09,
+    "top4": 7.51,
+    "rel": 0.54
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.01,
+    "rel": 53.68
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.0,
+    "rel": 53.86
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 79.26
    }
   }
  },
@@ -2313,104 +2313,104 @@
   "date": "2026-11-23",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 67.0,
+    "top4": 98.73,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 21.61,
+    "top4": 91.85,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 4.09,
+    "top4": 67.17,
+    "rel": 0.01
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.0,
+    "top4": 1.36,
+    "rel": 3.93
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.16,
+    "top4": 10.44,
+    "rel": 0.42
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.01,
+    "top4": 2.36,
+    "rel": 2.48
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.01,
+    "top4": 3.23,
+    "rel": 1.9
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.25,
+    "rel": 13.04
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.02,
+    "rel": 30.12
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 6.38,
+    "top4": 72.1,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.29,
+    "rel": 12.81
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.23,
+    "top4": 18.1,
+    "rel": 0.1
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.3,
+    "top4": 19.35,
+    "rel": 0.06
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.26,
+    "rel": 12.04
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.01,
+    "top4": 2.64,
+    "rel": 1.96
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 45.15
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.2,
+    "top4": 11.83,
+    "rel": 0.24
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.01,
+    "rel": 44.13
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.0,
+    "rel": 62.49
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.0,
-    "rel": 88.73
+    "top4": 0.01,
+    "rel": 69.12
    }
   }
  },
@@ -2418,104 +2418,104 @@
   "date": "2026-11-30",
   "clubs": {
    "Arsenal": {
-    "title": 39.44,
-    "top4": 88.7,
+    "title": 66.12,
+    "top4": 98.55,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 38.37,
-    "top4": 87.07,
+    "title": 22.84,
+    "top4": 91.57,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.6,
-    "top4": 46.2,
-    "rel": 0.08
+    "title": 4.85,
+    "top4": 64.62,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.71,
-    "top4": 23.03,
-    "rel": 0.5
+    "title": 0.01,
+    "top4": 0.6,
+    "rel": 6.14
    },
    "Chelsea": {
-    "title": 1.08,
-    "top4": 17.92,
-    "rel": 1.04
+    "title": 0.06,
+    "top4": 6.32,
+    "rel": 0.58
    },
    "Aston Villa": {
-    "title": 0.25,
-    "top4": 6.09,
-    "rel": 3.99
+    "title": 0.0,
+    "top4": 1.89,
+    "rel": 2.08
    },
    "Newcastle United": {
-    "title": 0.88,
-    "top4": 13.75,
-    "rel": 1.6
+    "title": 0.06,
+    "top4": 5.69,
+    "rel": 0.71
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.46,
-    "rel": 25.94
+    "top4": 0.42,
+    "rel": 7.52
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 2.31,
-    "rel": 10.28
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 40.38
    },
    "Brighton": {
-    "title": 7.14,
-    "top4": 48.8,
-    "rel": 0.1
+    "title": 4.27,
+    "top4": 61.95,
+    "rel": 0.01
    },
    "Nottingham Forest": {
-    "title": 0.23,
-    "top4": 4.05,
-    "rel": 5.68
+    "title": 0.0,
+    "top4": 0.5,
+    "rel": 7.34
    },
    "Bournemouth": {
-    "title": 1.29,
-    "top4": 16.33,
-    "rel": 1.29
+    "title": 0.55,
+    "top4": 24.33,
+    "rel": 0.05
    },
    "Brentford": {
-    "title": 2.06,
-    "top4": 24.79,
-    "rel": 0.53
+    "title": 0.96,
+    "top4": 26.29,
+    "rel": 0.02
    },
    "Fulham": {
-    "title": 0.05,
-    "top4": 2.74,
-    "rel": 8.29
+    "title": 0.0,
+    "top4": 0.13,
+    "rel": 15.95
    },
    "Everton": {
-    "title": 0.2,
-    "top4": 4.69,
-    "rel": 4.96
+    "title": 0.02,
+    "top4": 2.42,
+    "rel": 1.62
    },
    "Sunderland": {
-    "title": 0.01,
-    "top4": 0.23,
-    "rel": 35.49
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 53.39
    },
    "Leeds United": {
-    "title": 0.65,
-    "top4": 12.73,
-    "rel": 1.64
+    "title": 0.26,
+    "top4": 14.69,
+    "rel": 0.09
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.1,
-    "rel": 46.49
+    "top4": 0.01,
+    "rel": 48.83
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 63.37
+    "top4": 0.0,
+    "rel": 62.63
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 88.73
+    "rel": 52.66
    }
   }
  },
@@ -2523,104 +2523,104 @@
   "date": "2026-12-04",
   "clubs": {
    "Arsenal": {
-    "title": 35.78,
-    "top4": 88.73,
+    "title": 59.55,
+    "top4": 98.48,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 45.71,
-    "top4": 91.45,
+    "title": 32.13,
+    "top4": 95.54,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 3.67,
-    "top4": 35.7,
-    "rel": 0.39
+    "title": 3.14,
+    "top4": 61.27,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.08,
-    "top4": 20.82,
-    "rel": 0.91
+    "title": 0.0,
+    "top4": 0.33,
+    "rel": 9.83
    },
    "Chelsea": {
-    "title": 2.09,
-    "top4": 28.29,
-    "rel": 0.66
+    "title": 0.22,
+    "top4": 14.59,
+    "rel": 0.15
    },
    "Aston Villa": {
-    "title": 0.24,
-    "top4": 6.28,
-    "rel": 5.17
+    "title": 0.02,
+    "top4": 2.77,
+    "rel": 1.47
    },
    "Newcastle United": {
-    "title": 0.39,
-    "top4": 8.89,
-    "rel": 3.84
+    "title": 0.03,
+    "top4": 4.93,
+    "rel": 0.89
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.61,
-    "rel": 26.63
+    "top4": 0.37,
+    "rel": 8.08
    },
    "Crystal Palace": {
-    "title": 0.12,
-    "top4": 3.97,
-    "rel": 9.11
+    "title": 0.0,
+    "top4": 0.03,
+    "rel": 42.41
    },
    "Brighton": {
-    "title": 7.6,
-    "top4": 54.91,
-    "rel": 0.14
+    "title": 3.88,
+    "top4": 64.12,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.06,
-    "top4": 3.28,
-    "rel": 10.07
+    "title": 0.0,
+    "top4": 0.3,
+    "rel": 12.09
    },
    "Bournemouth": {
-    "title": 0.55,
-    "top4": 10.24,
-    "rel": 3.4
+    "title": 0.34,
+    "top4": 16.12,
+    "rel": 0.12
    },
    "Brentford": {
-    "title": 1.86,
-    "top4": 25.79,
-    "rel": 0.73
+    "title": 0.56,
+    "top4": 26.22,
+    "rel": 0.07
    },
    "Fulham": {
-    "title": 0.04,
-    "top4": 2.23,
-    "rel": 11.68
+    "title": 0.0,
+    "top4": 0.11,
+    "rel": 20.49
    },
    "Everton": {
-    "title": 0.21,
-    "top4": 4.25,
-    "rel": 6.62
+    "title": 0.0,
+    "top4": 1.53,
+    "rel": 2.75
    },
    "Sunderland": {
     "title": 0.0,
-    "top4": 0.14,
-    "rel": 43.5
+    "top4": 0.0,
+    "rel": 62.94
    },
    "Leeds United": {
-    "title": 0.6,
-    "top4": 14.01,
-    "rel": 1.81
+    "title": 0.13,
+    "top4": 13.22,
+    "rel": 0.21
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.37,
-    "rel": 32.5
+    "top4": 0.07,
+    "rel": 27.89
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.04,
-    "rel": 57.16
+    "top4": 0.0,
+    "rel": 64.82
    },
    "Hull City": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 85.68
+    "rel": 45.79
    }
   }
  },
@@ -2628,104 +2628,104 @@
   "date": "2026-12-07",
   "clubs": {
    "Arsenal": {
-    "title": 35.78,
-    "top4": 88.73,
+    "title": 58.47,
+    "top4": 98.64,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 45.71,
-    "top4": 91.45,
+    "title": 34.24,
+    "top4": 95.95,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 3.67,
-    "top4": 35.7,
-    "rel": 0.39
+    "title": 2.41,
+    "top4": 55.93,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.08,
-    "top4": 20.82,
-    "rel": 0.91
+    "title": 0.0,
+    "top4": 0.53,
+    "rel": 8.69
    },
    "Chelsea": {
-    "title": 2.09,
-    "top4": 28.29,
-    "rel": 0.66
+    "title": 0.42,
+    "top4": 22.39,
+    "rel": 0.09
    },
    "Aston Villa": {
-    "title": 0.24,
-    "top4": 6.28,
-    "rel": 5.17
+    "title": 0.0,
+    "top4": 2.41,
+    "rel": 1.95
    },
    "Newcastle United": {
-    "title": 0.39,
-    "top4": 8.89,
-    "rel": 3.84
+    "title": 0.02,
+    "top4": 2.68,
+    "rel": 1.96
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.61,
-    "rel": 26.63
+    "top4": 0.37,
+    "rel": 8.2
    },
    "Crystal Palace": {
-    "title": 0.12,
-    "top4": 3.97,
-    "rel": 9.11
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 45.4
    },
    "Brighton": {
-    "title": 7.6,
-    "top4": 54.91,
-    "rel": 0.14
+    "title": 3.54,
+    "top4": 64.34,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.06,
-    "top4": 3.28,
-    "rel": 10.07
+    "title": 0.0,
+    "top4": 0.23,
+    "rel": 12.95
    },
    "Bournemouth": {
-    "title": 0.55,
-    "top4": 10.24,
-    "rel": 3.4
+    "title": 0.07,
+    "top4": 9.67,
+    "rel": 0.31
    },
    "Brentford": {
-    "title": 1.86,
-    "top4": 25.79,
-    "rel": 0.73
+    "title": 0.5,
+    "top4": 28.03,
+    "rel": 0.0
    },
    "Fulham": {
-    "title": 0.04,
-    "top4": 2.23,
-    "rel": 11.68
+    "title": 0.0,
+    "top4": 0.06,
+    "rel": 23.26
    },
    "Everton": {
-    "title": 0.21,
-    "top4": 4.25,
-    "rel": 6.62
+    "title": 0.01,
+    "top4": 1.23,
+    "rel": 3.93
    },
    "Sunderland": {
     "title": 0.0,
-    "top4": 0.14,
-    "rel": 43.5
+    "top4": 0.0,
+    "rel": 51.71
    },
    "Leeds United": {
-    "title": 0.6,
-    "top4": 14.01,
-    "rel": 1.81
+    "title": 0.32,
+    "top4": 17.49,
+    "rel": 0.17
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.37,
-    "rel": 32.5
+    "top4": 0.04,
+    "rel": 36.35
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.04,
-    "rel": 57.16
+    "top4": 0.0,
+    "rel": 72.17
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.0,
-    "rel": 85.68
+    "top4": 0.01,
+    "rel": 32.86
    }
   }
  },
@@ -2733,104 +2733,104 @@
   "date": "2026-12-15",
   "clubs": {
    "Arsenal": {
-    "title": 35.78,
-    "top4": 88.73,
+    "title": 66.87,
+    "top4": 99.17,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 45.71,
-    "top4": 91.45,
+    "title": 25.34,
+    "top4": 94.35,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 3.67,
-    "top4": 35.7,
-    "rel": 0.39
+    "title": 1.83,
+    "top4": 49.71,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 1.08,
-    "top4": 20.82,
-    "rel": 0.91
+    "title": 0.0,
+    "top4": 0.1,
+    "rel": 10.51
    },
    "Chelsea": {
-    "title": 2.09,
-    "top4": 28.29,
-    "rel": 0.66
+    "title": 0.38,
+    "top4": 21.31,
+    "rel": 0.03
    },
    "Aston Villa": {
-    "title": 0.24,
-    "top4": 6.28,
-    "rel": 5.17
+    "title": 0.0,
+    "top4": 3.87,
+    "rel": 0.72
    },
    "Newcastle United": {
-    "title": 0.39,
-    "top4": 8.89,
-    "rel": 3.84
+    "title": 0.01,
+    "top4": 4.06,
+    "rel": 0.8
    },
    "Tottenham Hotspur": {
     "title": 0.0,
-    "top4": 0.61,
-    "rel": 26.63
+    "top4": 0.09,
+    "rel": 11.44
    },
    "Crystal Palace": {
-    "title": 0.12,
-    "top4": 3.97,
-    "rel": 9.11
+    "title": 0.0,
+    "top4": 0.05,
+    "rel": 33.38
    },
    "Brighton": {
-    "title": 7.6,
-    "top4": 54.91,
-    "rel": 0.14
+    "title": 4.68,
+    "top4": 68.88,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.06,
-    "top4": 3.28,
-    "rel": 10.07
+    "title": 0.0,
+    "top4": 0.14,
+    "rel": 14.86
    },
    "Bournemouth": {
-    "title": 0.55,
-    "top4": 10.24,
-    "rel": 3.4
+    "title": 0.04,
+    "top4": 7.55,
+    "rel": 0.51
    },
    "Brentford": {
-    "title": 1.86,
-    "top4": 25.79,
-    "rel": 0.73
+    "title": 0.68,
+    "top4": 34.21,
+    "rel": 0.02
    },
    "Fulham": {
-    "title": 0.04,
-    "top4": 2.23,
-    "rel": 11.68
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 29.23
    },
    "Everton": {
-    "title": 0.21,
-    "top4": 4.25,
-    "rel": 6.62
+    "title": 0.01,
+    "top4": 0.72,
+    "rel": 4.2
    },
    "Sunderland": {
     "title": 0.0,
-    "top4": 0.14,
-    "rel": 43.5
+    "top4": 0.01,
+    "rel": 52.1
    },
    "Leeds United": {
-    "title": 0.6,
-    "top4": 14.01,
-    "rel": 1.81
+    "title": 0.16,
+    "top4": 15.67,
+    "rel": 0.03
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.37,
-    "rel": 32.5
+    "top4": 0.03,
+    "rel": 44.06
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.04,
-    "rel": 57.16
+    "top4": 0.0,
+    "rel": 77.93
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.0,
-    "rel": 85.68
+    "top4": 0.07,
+    "rel": 20.18
    }
   }
  },
@@ -2838,104 +2838,104 @@
   "date": "2026-12-21",
   "clubs": {
    "Arsenal": {
-    "title": 47.38,
-    "top4": 89.49,
+    "title": 80.51,
+    "top4": 99.41,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 23.02,
-    "top4": 74.77,
-    "rel": 0.04
+    "title": 11.02,
+    "top4": 84.62,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.29,
-    "top4": 42.58,
-    "rel": 0.16
+    "title": 2.34,
+    "top4": 53.35,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 0.1,
-    "top4": 3.53,
-    "rel": 7.36
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 25.19
    },
    "Chelsea": {
-    "title": 2.17,
-    "top4": 22.53,
-    "rel": 0.69
+    "title": 0.12,
+    "top4": 9.91,
+    "rel": 0.04
    },
    "Aston Villa": {
-    "title": 1.1,
-    "top4": 15.87,
-    "rel": 1.22
+    "title": 0.08,
+    "top4": 10.56,
+    "rel": 0.04
    },
    "Newcastle United": {
-    "title": 0.76,
-    "top4": 11.65,
-    "rel": 1.74
+    "title": 0.09,
+    "top4": 7.91,
+    "rel": 0.06
    },
    "Tottenham Hotspur": {
-    "title": 0.04,
-    "top4": 1.8,
-    "rel": 10.26
+    "title": 0.0,
+    "top4": 0.22,
+    "rel": 3.39
    },
    "Crystal Palace": {
-    "title": 0.03,
-    "top4": 0.45,
-    "rel": 26.1
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 51.68
    },
    "Brighton": {
-    "title": 8.44,
-    "top4": 51.07,
-    "rel": 0.1
+    "title": 4.6,
+    "top4": 69.31,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.11,
-    "top4": 2.7,
-    "rel": 8.34
+    "title": 0.0,
+    "top4": 0.1,
+    "rel": 5.29
    },
    "Bournemouth": {
-    "title": 1.21,
-    "top4": 13.91,
-    "rel": 1.42
-   },
-   "Brentford": {
-    "title": 7.9,
-    "top4": 48.7,
+    "title": 0.05,
+    "top4": 6.29,
     "rel": 0.1
    },
+   "Brentford": {
+    "title": 0.96,
+    "top4": 37.84,
+    "rel": 0.01
+   },
    "Fulham": {
-    "title": 0.06,
-    "top4": 1.88,
-    "rel": 10.99
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 25.84
    },
    "Everton": {
-    "title": 0.07,
-    "top4": 2.04,
-    "rel": 10.79
+    "title": 0.0,
+    "top4": 0.04,
+    "rel": 6.26
    },
    "Sunderland": {
     "title": 0.0,
-    "top4": 0.14,
-    "rel": 43.33
+    "top4": 0.0,
+    "rel": 45.14
    },
    "Leeds United": {
-    "title": 1.31,
-    "top4": 16.79,
-    "rel": 0.88
+    "title": 0.23,
+    "top4": 20.31,
+    "rel": 0.0
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.03,
-    "rel": 60.3
+    "top4": 0.0,
+    "rel": 53.45
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 67.3
+    "top4": 0.0,
+    "rel": 79.84
    },
    "Hull City": {
-    "title": 0.01,
-    "top4": 0.06,
-    "rel": 48.88
+    "title": 0.0,
+    "top4": 0.11,
+    "rel": 3.67
    }
   }
  },
@@ -2943,104 +2943,104 @@
   "date": "2026-12-24",
   "clubs": {
    "Arsenal": {
-    "title": 47.08,
-    "top4": 88.47,
+    "title": 79.59,
+    "top4": 99.19,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 21.24,
-    "top4": 72.01,
+    "title": 10.61,
+    "top4": 83.18,
     "rel": 0.0
    },
    "Liverpool": {
-    "title": 6.54,
-    "top4": 41.18,
-    "rel": 0.14
+    "title": 2.25,
+    "top4": 52.53,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 0.15,
-    "top4": 3.8,
-    "rel": 6.87
+    "title": 0.0,
+    "top4": 0.02,
+    "rel": 24.53
    },
    "Chelsea": {
-    "title": 1.73,
-    "top4": 17.99,
-    "rel": 1.22
+    "title": 0.06,
+    "top4": 7.67,
+    "rel": 0.07
    },
    "Aston Villa": {
-    "title": 1.88,
-    "top4": 20.53,
-    "rel": 0.97
+    "title": 0.11,
+    "top4": 12.69,
+    "rel": 0.03
    },
    "Newcastle United": {
-    "title": 1.64,
-    "top4": 17.35,
-    "rel": 1.06
+    "title": 0.14,
+    "top4": 11.33,
+    "rel": 0.02
    },
    "Tottenham Hotspur": {
-    "title": 0.06,
-    "top4": 1.93,
-    "rel": 10.56
+    "title": 0.0,
+    "top4": 0.25,
+    "rel": 3.57
    },
    "Crystal Palace": {
-    "title": 0.01,
-    "top4": 0.52,
-    "rel": 26.25
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 50.61
    },
    "Brighton": {
-    "title": 11.54,
-    "top4": 57.24,
-    "rel": 0.04
+    "title": 6.09,
+    "top4": 74.72,
+    "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.17,
-    "top4": 3.19,
-    "rel": 7.29
+    "title": 0.0,
+    "top4": 0.08,
+    "rel": 5.03
    },
    "Bournemouth": {
-    "title": 0.86,
-    "top4": 12.53,
-    "rel": 1.96
+    "title": 0.03,
+    "top4": 4.97,
+    "rel": 0.15
    },
    "Brentford": {
-    "title": 4.96,
-    "top4": 37.3,
-    "rel": 0.21
+    "title": 0.57,
+    "top4": 28.69,
+    "rel": 0.01
    },
    "Fulham": {
-    "title": 0.03,
-    "top4": 1.0,
-    "rel": 15.51
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 30.48
    },
    "Everton": {
-    "title": 0.02,
-    "top4": 1.75,
-    "rel": 11.99
+    "title": 0.0,
+    "top4": 0.06,
+    "rel": 6.86
    },
    "Sunderland": {
     "title": 0.0,
-    "top4": 0.18,
-    "rel": 41.73
+    "top4": 0.0,
+    "rel": 44.78
    },
    "Leeds United": {
-    "title": 2.09,
-    "top4": 22.86,
-    "rel": 0.58
+    "title": 0.55,
+    "top4": 24.51,
+    "rel": 0.0
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.08,
-    "rel": 54.43
+    "top4": 0.0,
+    "rel": 48.66
    },
    "Ipswich Town": {
     "title": 0.0,
-    "top4": 0.01,
-    "rel": 72.23
+    "top4": 0.0,
+    "rel": 82.01
    },
    "Hull City": {
     "title": 0.0,
-    "top4": 0.08,
-    "rel": 46.96
+    "top4": 0.11,
+    "rel": 3.19
    }
   }
  },
@@ -3048,104 +3048,209 @@
   "date": "2026-12-28",
   "clubs": {
    "Arsenal": {
-    "title": 40.31,
-    "top4": 86.82,
+    "title": 68.35,
+    "top4": 99.19,
     "rel": 0.0
    },
    "Manchester City": {
-    "title": 23.9,
-    "top4": 73.69,
-    "rel": 0.02
+    "title": 17.25,
+    "top4": 89.89,
+    "rel": 0.0
    },
    "Liverpool": {
-    "title": 5.86,
-    "top4": 39.16,
-    "rel": 0.1
+    "title": 1.54,
+    "top4": 46.38,
+    "rel": 0.0
    },
    "Manchester United": {
-    "title": 0.14,
-    "top4": 4.46,
-    "rel": 5.72
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 15.46
    },
    "Chelsea": {
-    "title": 1.74,
-    "top4": 19.27,
-    "rel": 0.82
+    "title": 0.05,
+    "top4": 11.43,
+    "rel": 0.04
    },
    "Aston Villa": {
-    "title": 2.39,
-    "top4": 24.51,
-    "rel": 0.53
+    "title": 0.34,
+    "top4": 19.95,
+    "rel": 0.0
    },
    "Newcastle United": {
-    "title": 1.34,
-    "top4": 16.51,
-    "rel": 0.99
+    "title": 0.06,
+    "top4": 6.91,
+    "rel": 0.04
    },
    "Tottenham Hotspur": {
-    "title": 0.07,
-    "top4": 2.22,
-    "rel": 9.23
+    "title": 0.01,
+    "top4": 0.39,
+    "rel": 1.34
    },
    "Crystal Palace": {
-    "title": 0.04,
-    "top4": 0.71,
-    "rel": 22.67
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 46.62
    },
    "Brighton": {
-    "title": 17.89,
-    "top4": 69.08,
+    "title": 11.95,
+    "top4": 86.92,
     "rel": 0.0
    },
    "Nottingham Forest": {
-    "title": 0.09,
-    "top4": 2.09,
-    "rel": 9.41
+    "title": 0.0,
+    "top4": 0.05,
+    "rel": 7.17
    },
    "Bournemouth": {
-    "title": 0.65,
-    "top4": 9.69,
-    "rel": 2.32
+    "title": 0.01,
+    "top4": 2.22,
+    "rel": 0.34
    },
    "Brentford": {
-    "title": 4.13,
-    "top4": 32.36,
-    "rel": 0.31
+    "title": 0.27,
+    "top4": 21.24,
+    "rel": 0.0
    },
    "Fulham": {
-    "title": 0.01,
-    "top4": 0.47,
-    "rel": 22.61
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 48.16
    },
    "Everton": {
-    "title": 0.01,
-    "top4": 0.95,
-    "rel": 16.66
+    "title": 0.0,
+    "top4": 0.02,
+    "rel": 13.09
    },
    "Sunderland": {
     "title": 0.0,
-    "top4": 0.27,
-    "rel": 34.62
+    "top4": 0.0,
+    "rel": 24.76
    },
    "Leeds United": {
-    "title": 1.42,
-    "top4": 17.59,
-    "rel": 0.71
+    "title": 0.17,
+    "top4": 15.27,
+    "rel": 0.01
    },
    "Coventry City": {
     "title": 0.0,
-    "top4": 0.02,
-    "rel": 58.39
+    "top4": 0.0,
+    "rel": 58.61
    },
    "Ipswich Town": {
     "title": 0.0,
     "top4": 0.0,
-    "rel": 70.25
+    "rel": 81.61
    },
    "Hull City": {
-    "title": 0.01,
+    "title": 0.0,
     "top4": 0.13,
-    "rel": 44.64
+    "rel": 2.75
+   }
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "clubs": {
+   "Arsenal": {
+    "title": 68.35,
+    "top4": 99.19,
+    "rel": 0.0
+   },
+   "Manchester City": {
+    "title": 17.25,
+    "top4": 89.89,
+    "rel": 0.0
+   },
+   "Liverpool": {
+    "title": 1.54,
+    "top4": 46.38,
+    "rel": 0.0
+   },
+   "Manchester United": {
+    "title": 0.0,
+    "top4": 0.01,
+    "rel": 15.46
+   },
+   "Chelsea": {
+    "title": 0.05,
+    "top4": 11.43,
+    "rel": 0.04
+   },
+   "Aston Villa": {
+    "title": 0.34,
+    "top4": 19.95,
+    "rel": 0.0
+   },
+   "Newcastle United": {
+    "title": 0.06,
+    "top4": 6.91,
+    "rel": 0.04
+   },
+   "Tottenham Hotspur": {
+    "title": 0.01,
+    "top4": 0.39,
+    "rel": 1.34
+   },
+   "Crystal Palace": {
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 46.62
+   },
+   "Brighton": {
+    "title": 11.95,
+    "top4": 86.92,
+    "rel": 0.0
+   },
+   "Nottingham Forest": {
+    "title": 0.0,
+    "top4": 0.05,
+    "rel": 7.17
+   },
+   "Bournemouth": {
+    "title": 0.01,
+    "top4": 2.22,
+    "rel": 0.34
+   },
+   "Brentford": {
+    "title": 0.27,
+    "top4": 21.24,
+    "rel": 0.0
+   },
+   "Fulham": {
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 48.16
+   },
+   "Everton": {
+    "title": 0.0,
+    "top4": 0.02,
+    "rel": 13.09
+   },
+   "Sunderland": {
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 24.76
+   },
+   "Leeds United": {
+    "title": 0.17,
+    "top4": 15.27,
+    "rel": 0.01
+   },
+   "Coventry City": {
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 58.61
+   },
+   "Ipswich Town": {
+    "title": 0.0,
+    "top4": 0.0,
+    "rel": 81.61
+   },
+   "Hull City": {
+    "title": 0.0,
+    "top4": 0.13,
+    "rel": 2.75
    }
   }
  }

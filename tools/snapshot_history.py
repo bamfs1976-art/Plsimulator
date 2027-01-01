@@ -5,8 +5,8 @@ ratings, real fixtures and every result so far, and appends each club's title an
 probability (plus ratings) with today's date. The weekly workflow calls
 this after recalibrating, so the site accumulates a season-long record
 of how the odds moved. Gameweek Edge reads it for its Season odds page.
-Entries dated before 1 January 2027 didn't count points already won, so
-they don't compare with later ones.
+In-season entries dated before 1 January 2027 were rebuilt that day to count
+points already won. See tools/rebuild_history.py.
 Keeps at most the last 60 snapshots; replaces same-day entries so
 reruns are idempotent.
 """

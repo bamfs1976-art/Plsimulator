@@ -119,4 +119,6 @@ The page now shares Gameweek Edge's look. Home answers the season on one page: t
 
 - **Pass mark, set first:** every club's title, top-four and relegation chance within 3 points of `stakes`. The old script failed. The new one passes. `tests/test_snapshot_history.py` keeps checking it.
 - **A result that matches no fixture now stops the run** instead of being dropped.
-- **Older entries are untouched.** They ignore points already won, so the first new entry will look like a jump.
+- **The 23 in-season entries from 24 August to 28 December were rebuilt** with `tools/rebuild_history.py`. Each uses the ratings saved that day and the results dated before it. The seven pre-season entries were right already and are unchanged.
+- **The rebuild is a reconstruction.** The results feed had stalled for much of the autumn, so the model of the day didn't know all of these results. The originals stay in the git history.
+- **Checks, set first at 3 points:** the saved ratings reproduce every old entry (worst 1.6 out). Where a week's own `stakes` used the same results, the rebuilt odds match them (worst 0.6 out).
