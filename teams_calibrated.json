@@ -1,132 +1,132 @@
 {
   "Arsenal": {
-    "attack": 1.1272,
-    "defence": 0.6687,
-    "home": 1.0751,
-    "elo": 1898.7
+    "attack": 1.1397,
+    "defence": 0.6684,
+    "home": 1.0797,
+    "elo": 1904.8
   },
   "Manchester City": {
-    "attack": 1.2986,
-    "defence": 0.868,
-    "home": 0.9864,
-    "elo": 1857.6
+    "attack": 1.249,
+    "defence": 0.8417,
+    "home": 1.0207,
+    "elo": 1852.9
   },
   "Liverpool": {
-    "attack": 1.1223,
-    "defence": 0.8776,
-    "home": 0.9706,
-    "elo": 1783.3
+    "attack": 1.2173,
+    "defence": 0.8831,
+    "home": 0.93,
+    "elo": 1797.5
   },
   "Manchester United": {
-    "attack": 0.9968,
-    "defence": 1.135,
-    "home": 1.0963,
-    "elo": 1703.6
+    "attack": 0.9988,
+    "defence": 1.1098,
+    "home": 1.1073,
+    "elo": 1712.9
   },
   "Chelsea": {
-    "attack": 1.2092,
-    "defence": 1.0806,
-    "home": 0.9524,
-    "elo": 1713.2
+    "attack": 1.2571,
+    "defence": 1.0512,
+    "home": 0.9341,
+    "elo": 1725.1
   },
   "Aston Villa": {
-    "attack": 1.1562,
-    "defence": 0.9774,
-    "home": 0.9278,
-    "elo": 1786.4
+    "attack": 1.162,
+    "defence": 1.0304,
+    "home": 0.9478,
+    "elo": 1772.3
   },
   "Newcastle United": {
-    "attack": 1.0571,
-    "defence": 0.9797,
-    "home": 0.9913,
-    "elo": 1714.5
+    "attack": 1.0609,
+    "defence": 0.9904,
+    "home": 1.0063,
+    "elo": 1711.4
   },
   "Tottenham Hotspur": {
-    "attack": 0.8183,
-    "defence": 0.9462,
-    "home": 1.0117,
-    "elo": 1662.3
+    "attack": 0.8172,
+    "defence": 0.932,
+    "home": 1.0206,
+    "elo": 1664.1
   },
   "Crystal Palace": {
-    "attack": 0.9576,
-    "defence": 1.2245,
-    "home": 0.9673,
-    "elo": 1629.5
+    "attack": 0.9412,
+    "defence": 1.2178,
+    "home": 0.953,
+    "elo": 1619.3
   },
   "Brighton": {
-    "attack": 1.1371,
-    "defence": 0.7825,
-    "home": 1.0411,
-    "elo": 1777.1
+    "attack": 1.1252,
+    "defence": 0.7768,
+    "home": 1.0573,
+    "elo": 1775.2
   },
   "Nottingham Forest": {
-    "attack": 0.8688,
-    "defence": 0.969,
-    "home": 0.9357,
-    "elo": 1682.7
+    "attack": 0.8897,
+    "defence": 0.9699,
+    "home": 0.9335,
+    "elo": 1685.8
   },
   "Bournemouth": {
-    "attack": 1.0623,
-    "defence": 0.9791,
-    "home": 0.8719,
-    "elo": 1741.8
+    "attack": 1.0678,
+    "defence": 0.9474,
+    "home": 0.8749,
+    "elo": 1752.0
   },
   "Brentford": {
-    "attack": 1.0548,
-    "defence": 0.9074,
-    "home": 1.0866,
-    "elo": 1742.7
+    "attack": 1.079,
+    "defence": 0.898,
+    "home": 1.0833,
+    "elo": 1755.1
   },
   "Fulham": {
-    "attack": 0.7719,
-    "defence": 1.0287,
-    "home": 1.0167,
-    "elo": 1650.6
+    "attack": 0.7747,
+    "defence": 1.0295,
+    "home": 1.0298,
+    "elo": 1644.5
   },
   "Everton": {
-    "attack": 0.792,
-    "defence": 1.0055,
-    "home": 1.0258,
-    "elo": 1656.9
+    "attack": 0.7771,
+    "defence": 0.9683,
+    "home": 1.0203,
+    "elo": 1661.5
   },
   "Sunderland": {
-    "attack": 0.7238,
-    "defence": 0.9996,
-    "home": 0.9422,
-    "elo": 1685.6
+    "attack": 0.6975,
+    "defence": 0.9962,
+    "home": 0.9706,
+    "elo": 1676.3
   },
   "Leeds United": {
-    "attack": 0.8696,
-    "defence": 0.8254,
-    "home": 1.1315,
-    "elo": 1765.4
+    "attack": 0.9482,
+    "defence": 0.8071,
+    "home": 1.0728,
+    "elo": 1777.5
   },
   "Coventry City": {
-    "attack": 0.8248,
-    "defence": 1.3354,
-    "home": 1.0474,
-    "elo": 1692.4
+    "attack": 0.8136,
+    "defence": 1.3624,
+    "home": 1.0504,
+    "elo": 1680.1
   },
   "Ipswich Town": {
-    "attack": 0.79,
-    "defence": 1.3092,
-    "home": 0.9523,
-    "elo": 1648.1
+    "attack": 0.7704,
+    "defence": 1.3433,
+    "home": 0.9416,
+    "elo": 1636.3
   },
   "Hull City": {
-    "attack": 0.746,
-    "defence": 1.1003,
-    "home": 0.9699,
-    "elo": 1707.6
+    "attack": 0.7306,
+    "defence": 1.1761,
+    "home": 0.9658,
+    "elo": 1695.5
   },
   "_meta": {
-    "rho": -0.0984,
+    "rho": -0.1043,
     "seasons": [
       "2024-25",
       "2025-26",
       "2026-27"
     ],
-    "matches": 2129,
+    "matches": 2139,
     "half_life_days": 250,
     "note": "Written by the weekly recalibration job (tools/weekly_update.py); seasons/matches reflect its rolling window, not the README's default 2023-26 fit."
   }
