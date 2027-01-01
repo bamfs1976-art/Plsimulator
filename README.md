@@ -210,6 +210,23 @@ below were written before any test was run.
   upper end is below +0.001 RPS. It only counts as "better" if the whole
   interval is below zero.
 
+**Import: passed.** The two sources agree to 0.00 on the 98 matches both can
+supply, and all 180 finished matches now have xG. The FPL feed refuses two
+August matches because a player has since changed clubs. The original source
+covers those two.
+
+**Forecasts: passed, but the gain is unclear.**
+
+| Season forecast | Without | With | Change in RPS | 95% interval | Verdict |
+|---|---|---|---|---|---|
+| 2024/25 | 0.2017 | 0.2001 | −0.0016 | −0.0027 to −0.0007 | better |
+| 2025/26 | 0.2117 | 0.2118 | +0.0001 | −0.0011 to +0.0012 | unclear |
+| 2026/27 (18 matchdays) | 0.2054 | 0.2058 | +0.0004 | −0.0014 to +0.0021 | unclear |
+| All 940 matches | 0.2065 | 0.2059 | −0.0006 | −0.0013 to +0.0002 | **unclear** |
+
+The case for the fix is that the model again does what this page says it
+does. It is not proof of better forecasts this season.
+
 ## Calibrating ratings from real results
 
 `python3 -m plsim calibrate` fits all three rating columns from actual
