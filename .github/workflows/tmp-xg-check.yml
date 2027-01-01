@@ -12,16 +12,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: python tools/weekly_update.py
+      - run: python -m unittest discover tests
       - run: |
-          python3 - <<'PY'
-          from tools import build_xg as b
-          m = b.from_vaastav("2026-27")
-          f, done = b.from_fpl({})
-          both = sorted(set(m) & set(f))
-          gaps = sorted(((max(abs(float(m[k][c]) - float(f[k][c])) for c in ("hxg", "axg")), k) for k in both), reverse=True)
-          print("finished", done, "mirror", len(m), "fpl", len(f), "both", len(both))
-          print("widest gaps", gaps[:5])
-          print("score clashes", [k for k in both if (m[k]["hg"], m[k]["ag"]) != (f[k]["hg"], f[k]["ag"])])
+          python .claude/skills/verify/freshness.py
+          python - <<'PY'
+          import json
+          c = json.load(open("model.json"))["stakes"]["clubs"]
+          print("REHEARSAL", {k: round(v["title"] * 100, 1) for k, v in c.items() if v["title"] > .01})
           PY
-          python3 tools/build_xg.py 2026-27 --current
-          echo CSVSTART; cat data/xg-2026-27.csv; echo CSVEND
+          git status --short | head -40
