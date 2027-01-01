@@ -196,6 +196,20 @@ setting; 5 is the default because going lower adds little and does
 slightly worse than 5 on the most recent season, while 5 keeps some
 protection for clubs with little data.
 
+**This season's expected goals, restored (January 2027).** The xG import had
+crashed all season, because the source began writing scores as "3.0". The fit
+carried on with goals alone for 2026/27 and nobody was told. The pass marks
+below were written before any test was run.
+
+- **Import:** for matchdays 1 to 10, where both sources exist, every team's
+  xG from the FPL feed is within 0.10 of the original source's. Every
+  finished match has xG, or is named as missing.
+- **Forecasts:** replay 2024/25, 2025/26 and 2026/27 so far
+  (`tools/backtest_xg.py`), with and without the target season's own xG.
+  The fix passes if the average error is no higher and the 95% interval's
+  upper end is below +0.001 RPS. It only counts as "better" if the whole
+  interval is below zero.
+
 ## Calibrating ratings from real results
 
 `python3 -m plsim calibrate` fits all three rating columns from actual
