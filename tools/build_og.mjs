@@ -2,7 +2,7 @@
  *
  * Runs the SAME renderer the browser uses (../og-render.js) under headless
  * Chromium, so the social-share preview is drawn by identical code. The
- * card's numbers come from the latest published weekly snapshot in
+ * card's numbers come from the published stakes in
  * model.json, and the timestamp from season_state.updated — no wall-clock,
  * so the output is deterministic for a given model.json.
  *
@@ -39,12 +39,17 @@ function buildData() {
   const hist = model.odds_history || [];
   if (!hist.length) throw new Error("model.json has no odds_history to render");
   const snap = hist[hist.length - 1];
-  const clubs = snap.clubs;
+  /* stakes counts points already won, as the app does. The weekly snapshots
+     don't, so they are only the fallback. */
+  const st = model.stakes && model.stakes.clubs;
+  const clubs = st
+    ? Object.fromEntries(Object.entries(st).map(([t, c]) => [t, { title: 100 * c.title, top4: 100 * c.top4, rel: 100 * c.rel }]))
+    : snap.clubs;
   const colors = clubColors();
   const names = Object.keys(clubs);
   const byTitle = [...names].sort((a, b) => clubs[b].title - clubs[a].title);
   const byRel = [...names].sort((a, b) => clubs[b].rel - clubs[a].rel);
-  const seasons = (model.meta && model.meta.default_seasons) || 10000;
+  const seasons = (st && model.stakes.sims) || 10000;
   return {
     seasons: seasons.toLocaleString("en-US"),
     dateStr: fmtDate((model.season_state && model.season_state.updated) || snap.date),

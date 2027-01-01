@@ -14,6 +14,7 @@ site uses for per-match outcomes. Regenerate after each recalibration:
 
     python3 tools/build_clubs.py
 """
+import datetime
 import html
 import json
 import os
@@ -35,13 +36,6 @@ SITE = "https://plsimulation.netlify.app"
 
 def slugify(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
-
-
-def club_colors():
-    with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as fh:
-        text = fh.read()
-    m = re.search(r"const CLUB_COLOR = (\{.*?\});", text, re.S)
-    return json.loads(m.group(1)) if m else {}
 
 
 def load_bundle():
@@ -85,22 +79,43 @@ def remaining_fixtures(team, fixtures, model, rho, results):
     return rows
 
 
-def bar_svg(pos_pct, color):
-    """A 1–20 finishing-position histogram, same idiom as the app."""
-    w, cw = 640, 640 / 20
-    maxp = max(pos_pct) or 1
-    cells = []
-    for i, v in enumerate(pos_pct):
-        h = 96 * v / maxp
-        cells.append(
-            f'<rect x="{i * cw:.1f}" y="{100 - h:.1f}" width="{cw - 2:.1f}" height="{h:.1f}" '
-            f'rx="2" fill="{color}" fill-opacity="{0.3 + 0.7 * v / maxp:.2f}">'
-            f'<title>Position {i + 1}: {v:.1f}%</title></rect>'
-            f'<text x="{i * cw + cw / 2:.1f}" y="116" text-anchor="middle" class="axis">{i + 1}</text>'
-        )
+def pos_bars(pos_pct):
+    """The 1st to 20th finishing histogram. Plain HTML, so the labels stay
+    readable on a phone."""
+    top = max(pos_pct) or 1
+    mode = pos_pct.index(max(pos_pct))
+    bars = "".join(
+        f'<i style="height:{100 * v / top:.1f}%;opacity:{0.35 + 0.65 * v / top:.2f}" '
+        f'title="{ordinal(i + 1)}: {v:.1f}%"></i>'
+        for i, v in enumerate(pos_pct)
+    )
     return (
-        f'<svg viewBox="0 0 {w} 122" role="img" aria-label="Finishing-position distribution" '
-        f'style="width:100%;height:auto">{"".join(cells)}</svg>'
+        f'<div class="bars" role="img" aria-label="Most likely finish {ordinal(mode + 1)}, '
+        f'{pos_pct[mode]:.0f}%">{bars}</div>'
+        '<div class="ends" aria-hidden="true"><span>1st</span><span>10th</span><span>20th</span></div>'
+    )
+
+
+def ordinal(k):
+    if 10 < k % 100 < 14:
+        return f"{k}th"
+    return f"{k}" + {1: "st", 2: "nd", 3: "rd"}.get(k % 10, "th")
+
+
+def nice_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {d:%B %Y}"
+
+
+def fixture_html(r):
+    w, l = round(r["w"] * 100), round(r["l"] * 100)
+    d = 100 - w - l
+    return (
+        f'<div class="fx"><p>{e(r["opp"])} {"at home" if r["home"] else "away"}'
+        f'<span>Matchday {r["md"]}</span></p>'
+        f'<div class="split" aria-hidden="true"><span class="w" style="flex:{w}">{w}</span>'
+        f'<span class="d" style="flex:{d}">{d}</span><span class="l" style="flex:{l}">{l}</span></div>'
+        f'<span class="sr">Win {w}%, draw {d}%, lose {l}%</span></div>'
     )
 
 
@@ -128,57 +143,48 @@ PAGE = """<!DOCTYPE html>
 <meta name="twitter:title" content="{og_title}">
 <meta name="twitter:description" content="{og_desc}">
 <meta name="twitter:image" content="{site}/og-default.png">
-<meta name="theme-color" content="#2a78d6">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%232a78d6'/%3E%3Ctext x='8' y='11.5' font-size='9' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3EPL%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0b5a33">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){{var t;try{{t=localStorage.getItem("plsim-theme")}}catch(_){{}}
+if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+document.documentElement.dataset.theme=t}})();</script>
 <style>
-  :root {{
-    --surface:#fff; --surface-2:#f4f4f2; --text-1:#1a1a19; --text-2:#55544e; --text-3:#8a887f;
-    --border:#e3e2dd; --series-1:#2a78d6; --series-2:#1baf7a; --accent:#2a78d6; --danger:#e34948;
-    --grad:linear-gradient(118deg,#2456b8 0%,#2a78d6 48%,#6c56c9 100%); --grad-glow:0 6px 24px rgba(42,120,214,.25);
-    --font-display:'Bricolage Grotesque',system-ui,sans-serif; --font-body:'Public Sans',system-ui,sans-serif;
-  }}
-  @media (prefers-color-scheme: dark) {{
-    :root {{
-      --surface:#1a1a19; --surface-2:#242422; --text-1:#fff; --text-2:#c3c2b7; --text-3:#8a887f;
-      --border:#3a3935; --series-1:#3987e5; --series-2:#199e70; --accent:#3987e5; --danger:#e66767;
-      --grad:linear-gradient(118deg,#2f6fd8 0%,#3f8ce8 48%,#8a74e8 100%); --grad-glow:0 6px 26px rgba(63,140,232,.22);
-    }}
-  }}
+  /* Same look as the app. Inter, SIL Open Font License: /fonts/LICENSE.txt. */
+  @font-face {{ font-family:'Inter'; font-weight:100 900; font-display:swap; src:url(/fonts/inter-latin-wght-normal.woff2) format('woff2'); }}
+  :root {{ color-scheme:light; --bg:#f4f6f8; --surface:#fff; --surface-2:#eef1f4; --border:#dde2e6; --text-1:#10171e; --text-2:#4a5763; --accent:#0f6d3d; --on-accent:#fff; --blue:#2e6ac2; --on-blue:#fff; }}
+  :root[data-theme="dark"] {{ color-scheme:dark; --bg:#0a0c0f; --surface:#111418; --surface-2:#1a2026; --border:#2a323b; --text-1:#e8ecf1; --text-2:#aab3be; --accent:#00d26a; --on-accent:#0a0c0f; --blue:#4f92ff; --on-blue:#0a0c0f; }}
   * {{ box-sizing:border-box; }}
-  body {{ margin:0; background:var(--surface); color:var(--text-1); font:15px/1.55 var(--font-body); }}
-  h1,h2,.v {{ font-family:var(--font-display); letter-spacing:-.02em; }}
-  td,.v {{ font-variant-numeric:tabular-nums; }}
-  .wrap {{ max-width:960px; margin:0 auto; padding:24px 20px 64px; }}
-  a {{ color:var(--accent); }}
-  .crumbs {{ font-size:13px; color:var(--text-3); margin-bottom:14px; }}
-  .crumbs a {{ text-decoration:none; }}
-  .brand {{ display:flex; align-items:center; gap:10px; margin-bottom:6px; }}
-  .mark {{ width:34px; height:34px; border-radius:9px; background:var(--grad); color:#fff;
-    font:800 15px/34px var(--font-display); text-align:center; box-shadow:var(--grad-glow); flex-shrink:0; }}
-  h1 {{ font-size:26px; margin:0; }}
-  .sub {{ color:var(--text-2); margin:4px 0 20px; }}
-  .dot {{ display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:8px; vertical-align:baseline; }}
-  .hero {{ display:flex; gap:14px; flex-wrap:wrap; margin:2px 0 24px;
-    background:linear-gradient(rgba(0,0,0,.24),rgba(0,0,0,.24)),var(--grad);
-    border-radius:14px; padding:12px; box-shadow:var(--grad-glow); }}
-  .hero .stat {{ flex:1 1 130px; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.22);
-    border-radius:10px; padding:12px 14px; min-width:0; }}
-  .hero .k {{ font-size:11px; color:rgba(255,255,255,.92); letter-spacing:.07em; text-transform:uppercase; font-weight:700; }}
-  .hero .v {{ font-size:24px; font-weight:800; color:#fff; line-height:1.2; }}
-  .hero .s {{ font-size:12px; color:rgba(255,255,255,.92); }}
-  h2 {{ font-size:18px; margin:30px 0 10px; }}
-  table {{ border-collapse:collapse; width:100%; font-size:14px; }}
-  th,td {{ text-align:right; padding:6px 9px; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }}
-  th {{ color:var(--text-2); font-weight:600; font-size:12px; }}
-  th.t,td.t {{ text-align:left; }}
-  .scroll {{ overflow-x:auto; }}
-  .axis {{ font-size:11px; fill:var(--text-3); }}
-  .note {{ color:var(--text-3); font-size:13px; margin-top:8px; }}
-  .bar {{ background-size:var(--w) 100%; background-repeat:no-repeat; }}
-  footer {{ margin-top:44px; padding-top:18px; border-top:1px solid var(--border); color:var(--text-3); font-size:13px; }}
+  body {{ margin:0; background:var(--bg); color:var(--text-1); font:15px/1.5 'Inter',system-ui,sans-serif; }}
+  h1,h2,p {{ margin:0; }}
+  .wrap {{ max-width:760px; margin:0 auto; padding:0 14px 48px; }}
+  a {{ color:var(--accent); font-weight:700; }}
+  :focus-visible {{ outline:3px solid var(--accent); outline-offset:2px; }}
+  .crumbs a {{ display:inline-flex; align-items:center; min-height:48px; text-decoration:none; }}
+  .top {{ background:#0b5a33; color:#fff; border-radius:4px; padding:18px 16px; }}
+  h1 {{ font-size:18px; font-weight:700; }}
+  .big {{ display:flex; align-items:baseline; gap:10px; font-weight:600; margin:6px 0 10px; }}
+  .big b {{ font-size:56px; font-weight:800; line-height:1; letter-spacing:-.03em; }}
+  .top p {{ font-size:14px; }}
+  .card {{ background:var(--surface); border:1px solid var(--border); border-radius:4px; padding:16px; margin-top:14px; }}
+  h2 {{ font-size:18px; font-weight:700; letter-spacing:-.01em; margin-bottom:12px; }}
+  .line {{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:6px 0; color:var(--text-2); }}
+  .line b {{ font-size:20px; font-weight:800; color:var(--text-1); font-variant-numeric:tabular-nums; }}
+  .bars {{ display:flex; align-items:flex-end; gap:2px; height:110px; }}
+  .bars i {{ flex:1; min-height:1px; background:var(--accent); border-radius:2px 2px 0 0; }}
+  .ends {{ display:flex; justify-content:space-between; font-size:13px; color:var(--text-2); margin-top:4px; }}
+  .note,footer {{ color:var(--text-2); font-size:14px; margin-top:10px; }}
+  .fx {{ border-top:1px solid var(--border); padding:10px 0; }}
+  .fx p {{ display:flex; justify-content:space-between; gap:10px; margin-bottom:5px; font-weight:600; }}
+  .fx p span {{ color:var(--text-2); font-weight:400; font-size:14px; }}
+  .split {{ display:flex; gap:2px; height:22px; border-radius:4px; overflow:hidden; font-size:12px; font-weight:700; }}
+  .split span {{ display:grid; place-items:center; min-width:30px; font-variant-numeric:tabular-nums; }}
+  .w {{ background:var(--accent); color:var(--on-accent); }} .d {{ background:var(--surface-2); }} .l {{ background:var(--blue); color:var(--on-blue); }}
+  .key {{ display:flex; gap:16px; font-size:13px; color:var(--text-2); margin-bottom:8px; }}
+  .key i {{ display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px; }}
+  .sr {{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }}
+  footer {{ margin-top:22px; }}
 </style>
 <script type="application/ld+json">
 {jsonld}
@@ -186,31 +192,30 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <nav class="crumbs"><a href="{site}/">PL Simulator</a> › {team}</nav>
-  <div class="brand"><span class="mark">PL</span><h1><span class="dot" style="background:{color}"></span>{team}</h1></div>
-  <p class="sub">2026/27 Premier League forecast — {sims:,} simulated seasons of the real fixture list, recalibrated weekly.{recal}</p>
-
-  <div class="hero">
-    <div class="stat"><div class="k">Title</div><div class="v">{title:.1f}%</div></div>
-    <div class="stat"><div class="k">Top 4</div><div class="v">{top4:.1f}%</div></div>
-    <div class="stat"><div class="k">European</div><div class="v">{europe:.1f}%</div><div class="s">top-7 finish</div></div>
-    <div class="stat"><div class="k">Relegation</div><div class="v">{rel:.1f}%</div></div>
-    <div class="stat"><div class="k">Expected points</div><div class="v">{xpts:.0f}</div><div class="s">likely finish {mlpos}</div></div>
+  <nav class="crumbs"><a href="/">‹ All 20 clubs</a></nav>
+  <main>
+  <div class="top">
+    <h1>{team}'s season forecast</h1>
+    <div class="big"><b>{xpts:.0f}</b> points on average</div>
+    <p>The most likely finish is {mlord}, in {mlpct:.0f}% of {sims:,} simulated 2026/27 seasons.{recal}</p>
   </div>
-
-  <h2>Finishing-position distribution</h2>
+  <section class="card"><h2>{team}'s chances</h2>
+    <div class="line"><span>Win the title</span><b>{title:.1f}%</b></div>
+    <div class="line"><span>Finish in the top four</span><b>{top4:.1f}%</b></div>
+    <div class="line"><span>Finish in the top seven</span><b>{europe:.1f}%</b></div>
+    <div class="line"><span>Go down</span><b>{rel:.1f}%</b></div>
+  </section>
+  <section class="card"><h2>Where they finish</h2>
   {dist}
-  <p class="note">How often {team} finishes in each position across {sims:,} simulated seasons. Darker = more likely.</p>
-
-  <h2>Remaining fixtures — win / draw / loss</h2>
-  <div class="scroll"><table>
-    <thead><tr><th class="t">Matchday</th><th class="t">Fixture</th><th>Win</th><th>Draw</th><th>Loss</th></tr></thead>
-    <tbody>{fixtures}</tbody>
-  </table></div>
-  <p class="note">Per-match probabilities from the same Poisson + Dixon-Coles model behind the simulator. Home advantage and opponent strength are both priced in.</p>
-
+  <p class="note">A taller bar is a more likely finish.</p></section>
+  <section class="card"><h2>Matches still to count</h2>
+  <div class="key" aria-hidden="true"><span><i class="w"></i>Win %</span><span><i class="d"></i>Draw</span><span><i class="l"></i>Lose</span></div>
+  {fixtures}
+  <p class="note">Results go in every Monday, so a match played since then still shows here.</p></section>
+  </main>
   <footer>
-    <a href="{site}/">← Run the full simulator</a> · <a href="{site}/">title &amp; relegation odds for all 20 clubs</a>
+    <a href="/">Run the full simulator</a>
+    <p class="note">Unofficial. Not connected to the Premier League or any club. Chances are estimates, not advice.</p>
   </footer>
 </div>
 </body>
@@ -229,8 +234,7 @@ def build():
     season = bundle.get("season_state") or {}
     recal = ""
     if season.get("updated"):
-        recal = f" Last recalibrated {e(season['updated'])}."
-    colors = club_colors()
+        recal = f" Updated {nice_date(season['updated'])}."
 
     print(f"Running {SIMS:,} seasons for position distributions ...", flush=True)
     agg, model = run_montecarlo(teams, fixtures, rho, results)
@@ -248,18 +252,12 @@ def build():
         rel = 100 * agg.prob_position_range(team, 18, 20)
         xpts = agg.points_sum[team] / n
         mlpos = pos_pct.index(max(pos_pct)) + 1
-        color = colors.get(team, "#2a78d6")
 
         rows = remaining_fixtures(team, fixtures, model, rho, results)
-        frows = "".join(
-            f'<tr><td class="t">MD{r["md"]}</td>'
-            f'<td class="t">{"vs " if r["home"] else "at "}{e(r["opp"])}</td>'
-            f'<td>{r["w"] * 100:.0f}%</td><td>{r["d"] * 100:.0f}%</td><td>{r["l"] * 100:.0f}%</td></tr>'
-            for r in rows
-        ) or '<tr><td colspan="5" class="t">Season complete.</td></tr>'
+        frows = "".join(fixture_html(r) for r in rows) or "<p>The season is complete.</p>"
 
         canonical = f"{SITE}/clubs/{slug}/"
-        title_tag = f"{team} 2026/27 odds — Premier League title & relegation forecast | PL Simulator"
+        title_tag = f"{team} 2026/27 odds: Premier League title and relegation forecast | PL Simulator"
         desc = (
             f"{team}'s 2026/27 Premier League chances from {n:,} Monte Carlo seasons: "
             f"{title:.0f}% title, {top4:.0f}% top four, {rel:.0f}% relegation, plus every "
@@ -267,7 +265,7 @@ def build():
         )
         og_desc = (
             f"{title:.0f}% title · {top4:.0f}% top four · {rel:.0f}% relegation, from {n:,} "
-            f"simulated 2026/27 seasons — with per-fixture win/draw/loss odds."
+            f"simulated 2026/27 seasons, with per-fixture win/draw/loss odds."
         )
         jsonld = json.dumps({
             "@context": "https://schema.org",
@@ -284,10 +282,11 @@ def build():
 
         page = PAGE.format(
             page_title=e(title_tag), desc=e(desc), canonical=canonical, site=SITE,
-            og_title=e(f"{team} — 2026/27 Premier League odds"), og_desc=e(og_desc),
-            jsonld=jsonld, team=e(team), color=e(color), sims=n, recal=recal,
-            title=title, top4=top4, europe=europe, rel=rel, xpts=xpts, mlpos=mlpos,
-            dist=bar_svg(pos_pct, color), fixtures=frows,
+            og_title=e(f"{team}: 2026/27 Premier League odds"), og_desc=e(og_desc),
+            jsonld=jsonld, team=e(team), sims=n, recal=recal,
+            title=title, top4=top4, europe=europe, rel=rel, xpts=xpts,
+            dist=pos_bars(pos_pct), fixtures=frows,
+            mlord=ordinal(mlpos), mlpct=max(pos_pct),
         )
         club_dir = os.path.join(out_root, slug)
         os.makedirs(club_dir, exist_ok=True)

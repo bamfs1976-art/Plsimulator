@@ -3,72 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Everton 2026/27 odds — Premier League title &amp; relegation forecast | PL Simulator</title>
+<title>Everton 2026/27 odds: Premier League title and relegation forecast | PL Simulator</title>
 <meta name="description" content="Everton&#x27;s 2026/27 Premier League chances from 8,000 Monte Carlo seasons: 0% title, 0% top four, 13% relegation, plus every remaining fixture&#x27;s win/draw/loss odds.">
 <link rel="canonical" href="https://plsimulation.netlify.app/clubs/everton/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Everton — 2026/27 Premier League odds">
-<meta property="og:description" content="0% title · 0% top four · 13% relegation, from 8,000 simulated 2026/27 seasons — with per-fixture win/draw/loss odds.">
+<meta property="og:title" content="Everton: 2026/27 Premier League odds">
+<meta property="og:description" content="0% title · 0% top four · 13% relegation, from 8,000 simulated 2026/27 seasons, with per-fixture win/draw/loss odds.">
 <meta property="og:url" content="https://plsimulation.netlify.app/clubs/everton/">
 <meta property="og:image" content="https://plsimulation.netlify.app/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Everton — 2026/27 Premier League odds">
-<meta name="twitter:description" content="0% title · 0% top four · 13% relegation, from 8,000 simulated 2026/27 seasons — with per-fixture win/draw/loss odds.">
+<meta name="twitter:title" content="Everton: 2026/27 Premier League odds">
+<meta name="twitter:description" content="0% title · 0% top four · 13% relegation, from 8,000 simulated 2026/27 seasons, with per-fixture win/draw/loss odds.">
 <meta name="twitter:image" content="https://plsimulation.netlify.app/og-default.png">
-<meta name="theme-color" content="#2a78d6">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%232a78d6'/%3E%3Ctext x='8' y='11.5' font-size='9' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3EPL%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0b5a33">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var t;try{t=localStorage.getItem("plsim-theme")}catch(_){}
+if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+document.documentElement.dataset.theme=t})();</script>
 <style>
-  :root {
-    --surface:#fff; --surface-2:#f4f4f2; --text-1:#1a1a19; --text-2:#55544e; --text-3:#8a887f;
-    --border:#e3e2dd; --series-1:#2a78d6; --series-2:#1baf7a; --accent:#2a78d6; --danger:#e34948;
-    --grad:linear-gradient(118deg,#2456b8 0%,#2a78d6 48%,#6c56c9 100%); --grad-glow:0 6px 24px rgba(42,120,214,.25);
-    --font-display:'Bricolage Grotesque',system-ui,sans-serif; --font-body:'Public Sans',system-ui,sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --surface:#1a1a19; --surface-2:#242422; --text-1:#fff; --text-2:#c3c2b7; --text-3:#8a887f;
-      --border:#3a3935; --series-1:#3987e5; --series-2:#199e70; --accent:#3987e5; --danger:#e66767;
-      --grad:linear-gradient(118deg,#2f6fd8 0%,#3f8ce8 48%,#8a74e8 100%); --grad-glow:0 6px 26px rgba(63,140,232,.22);
-    }
-  }
+  /* Same look as the app. Inter, SIL Open Font License: /fonts/LICENSE.txt. */
+  @font-face { font-family:'Inter'; font-weight:100 900; font-display:swap; src:url(/fonts/inter-latin-wght-normal.woff2) format('woff2'); }
+  :root { color-scheme:light; --bg:#f4f6f8; --surface:#fff; --surface-2:#eef1f4; --border:#dde2e6; --text-1:#10171e; --text-2:#4a5763; --accent:#0f6d3d; --on-accent:#fff; --blue:#2e6ac2; --on-blue:#fff; }
+  :root[data-theme="dark"] { color-scheme:dark; --bg:#0a0c0f; --surface:#111418; --surface-2:#1a2026; --border:#2a323b; --text-1:#e8ecf1; --text-2:#aab3be; --accent:#00d26a; --on-accent:#0a0c0f; --blue:#4f92ff; --on-blue:#0a0c0f; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--surface); color:var(--text-1); font:15px/1.55 var(--font-body); }
-  h1,h2,.v { font-family:var(--font-display); letter-spacing:-.02em; }
-  td,.v { font-variant-numeric:tabular-nums; }
-  .wrap { max-width:960px; margin:0 auto; padding:24px 20px 64px; }
-  a { color:var(--accent); }
-  .crumbs { font-size:13px; color:var(--text-3); margin-bottom:14px; }
-  .crumbs a { text-decoration:none; }
-  .brand { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
-  .mark { width:34px; height:34px; border-radius:9px; background:var(--grad); color:#fff;
-    font:800 15px/34px var(--font-display); text-align:center; box-shadow:var(--grad-glow); flex-shrink:0; }
-  h1 { font-size:26px; margin:0; }
-  .sub { color:var(--text-2); margin:4px 0 20px; }
-  .dot { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:8px; vertical-align:baseline; }
-  .hero { display:flex; gap:14px; flex-wrap:wrap; margin:2px 0 24px;
-    background:linear-gradient(rgba(0,0,0,.24),rgba(0,0,0,.24)),var(--grad);
-    border-radius:14px; padding:12px; box-shadow:var(--grad-glow); }
-  .hero .stat { flex:1 1 130px; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.22);
-    border-radius:10px; padding:12px 14px; min-width:0; }
-  .hero .k { font-size:11px; color:rgba(255,255,255,.92); letter-spacing:.07em; text-transform:uppercase; font-weight:700; }
-  .hero .v { font-size:24px; font-weight:800; color:#fff; line-height:1.2; }
-  .hero .s { font-size:12px; color:rgba(255,255,255,.92); }
-  h2 { font-size:18px; margin:30px 0 10px; }
-  table { border-collapse:collapse; width:100%; font-size:14px; }
-  th,td { text-align:right; padding:6px 9px; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }
-  th { color:var(--text-2); font-weight:600; font-size:12px; }
-  th.t,td.t { text-align:left; }
-  .scroll { overflow-x:auto; }
-  .axis { font-size:11px; fill:var(--text-3); }
-  .note { color:var(--text-3); font-size:13px; margin-top:8px; }
-  .bar { background-size:var(--w) 100%; background-repeat:no-repeat; }
-  footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--border); color:var(--text-3); font-size:13px; }
+  body { margin:0; background:var(--bg); color:var(--text-1); font:15px/1.5 'Inter',system-ui,sans-serif; }
+  h1,h2,p { margin:0; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 14px 48px; }
+  a { color:var(--accent); font-weight:700; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  .crumbs a { display:inline-flex; align-items:center; min-height:48px; text-decoration:none; }
+  .top { background:#0b5a33; color:#fff; border-radius:4px; padding:18px 16px; }
+  h1 { font-size:18px; font-weight:700; }
+  .big { display:flex; align-items:baseline; gap:10px; font-weight:600; margin:6px 0 10px; }
+  .big b { font-size:56px; font-weight:800; line-height:1; letter-spacing:-.03em; }
+  .top p { font-size:14px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:4px; padding:16px; margin-top:14px; }
+  h2 { font-size:18px; font-weight:700; letter-spacing:-.01em; margin-bottom:12px; }
+  .line { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:6px 0; color:var(--text-2); }
+  .line b { font-size:20px; font-weight:800; color:var(--text-1); font-variant-numeric:tabular-nums; }
+  .bars { display:flex; align-items:flex-end; gap:2px; height:110px; }
+  .bars i { flex:1; min-height:1px; background:var(--accent); border-radius:2px 2px 0 0; }
+  .ends { display:flex; justify-content:space-between; font-size:13px; color:var(--text-2); margin-top:4px; }
+  .note,footer { color:var(--text-2); font-size:14px; margin-top:10px; }
+  .fx { border-top:1px solid var(--border); padding:10px 0; }
+  .fx p { display:flex; justify-content:space-between; gap:10px; margin-bottom:5px; font-weight:600; }
+  .fx p span { color:var(--text-2); font-weight:400; font-size:14px; }
+  .split { display:flex; gap:2px; height:22px; border-radius:4px; overflow:hidden; font-size:12px; font-weight:700; }
+  .split span { display:grid; place-items:center; min-width:30px; font-variant-numeric:tabular-nums; }
+  .w { background:var(--accent); color:var(--on-accent); } .d { background:var(--surface-2); } .l { background:var(--blue); color:var(--on-blue); }
+  .key { display:flex; gap:16px; font-size:13px; color:var(--text-2); margin-bottom:8px; }
+  .key i { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  footer { margin-top:22px; }
 </style>
 <script type="application/ld+json">
 {
@@ -91,31 +82,30 @@
 </head>
 <body>
 <div class="wrap">
-  <nav class="crumbs"><a href="https://plsimulation.netlify.app/">PL Simulator</a> › Everton</nav>
-  <div class="brand"><span class="mark">PL</span><h1><span class="dot" style="background:#003399"></span>Everton</h1></div>
-  <p class="sub">2026/27 Premier League forecast — 8,000 simulated seasons of the real fixture list, recalibrated weekly. Last recalibrated 2026-12-28.</p>
-
-  <div class="hero">
-    <div class="stat"><div class="k">Title</div><div class="v">0.0%</div></div>
-    <div class="stat"><div class="k">Top 4</div><div class="v">0.0%</div></div>
-    <div class="stat"><div class="k">European</div><div class="v">0.6%</div><div class="s">top-7 finish</div></div>
-    <div class="stat"><div class="k">Relegation</div><div class="v">13.1%</div></div>
-    <div class="stat"><div class="k">Expected points</div><div class="v">42</div><div class="s">likely finish 14</div></div>
+  <nav class="crumbs"><a href="/">‹ All 20 clubs</a></nav>
+  <main>
+  <div class="top">
+    <h1>Everton's season forecast</h1>
+    <div class="big"><b>42</b> points on average</div>
+    <p>The most likely finish is 14th, in 15% of 8,000 simulated 2026/27 seasons. Updated 28 December 2026.</p>
   </div>
-
-  <h2>Finishing-position distribution</h2>
-  <svg viewBox="0 0 640 122" role="img" aria-label="Finishing-position distribution" style="width:100%;height:auto"><rect x="0.0" y="100.0" width="30.0" height="0.0" rx="2" fill="#003399" fill-opacity="0.30"><title>Position 1: 0.0%</title></rect><text x="16.0" y="116" text-anchor="middle" class="axis">1</text><rect x="32.0" y="100.0" width="30.0" height="0.0" rx="2" fill="#003399" fill-opacity="0.30"><title>Position 2: 0.0%</title></rect><text x="48.0" y="116" text-anchor="middle" class="axis">2</text><rect x="64.0" y="99.9" width="30.0" height="0.1" rx="2" fill="#003399" fill-opacity="0.30"><title>Position 3: 0.0%</title></rect><text x="80.0" y="116" text-anchor="middle" class="axis">3</text><rect x="96.0" y="99.9" width="30.0" height="0.1" rx="2" fill="#003399" fill-opacity="0.30"><title>Position 4: 0.0%</title></rect><text x="112.0" y="116" text-anchor="middle" class="axis">4</text><rect x="128.0" y="99.9" width="30.0" height="0.1" rx="2" fill="#003399" fill-opacity="0.30"><title>Position 5: 0.0%</title></rect><text x="144.0" y="116" text-anchor="middle" class="axis">5</text><rect x="160.0" y="98.7" width="30.0" height="1.3" rx="2" fill="#003399" fill-opacity="0.31"><title>Position 6: 0.2%</title></rect><text x="176.0" y="116" text-anchor="middle" class="axis">6</text><rect x="192.0" y="97.8" width="30.0" height="2.2" rx="2" fill="#003399" fill-opacity="0.32"><title>Position 7: 0.3%</title></rect><text x="208.0" y="116" text-anchor="middle" class="axis">7</text><rect x="224.0" y="95.2" width="30.0" height="4.8" rx="2" fill="#003399" fill-opacity="0.34"><title>Position 8: 0.7%</title></rect><text x="240.0" y="116" text-anchor="middle" class="axis">8</text><rect x="256.0" y="87.6" width="30.0" height="12.4" rx="2" fill="#003399" fill-opacity="0.39"><title>Position 9: 1.9%</title></rect><text x="272.0" y="116" text-anchor="middle" class="axis">9</text><rect x="288.0" y="75.5" width="30.0" height="24.5" rx="2" fill="#003399" fill-opacity="0.48"><title>Position 10: 3.7%</title></rect><text x="304.0" y="116" text-anchor="middle" class="axis">10</text><rect x="320.0" y="56.6" width="30.0" height="43.4" rx="2" fill="#003399" fill-opacity="0.62"><title>Position 11: 6.6%</title></rect><text x="336.0" y="116" text-anchor="middle" class="axis">11</text><rect x="352.0" y="36.9" width="30.0" height="63.1" rx="2" fill="#003399" fill-opacity="0.76"><title>Position 12: 9.6%</title></rect><text x="368.0" y="116" text-anchor="middle" class="axis">12</text><rect x="384.0" y="18.0" width="30.0" height="82.0" rx="2" fill="#003399" fill-opacity="0.90"><title>Position 13: 12.5%</title></rect><text x="400.0" y="116" text-anchor="middle" class="axis">13</text><rect x="416.0" y="4.0" width="30.0" height="96.0" rx="2" fill="#003399" fill-opacity="1.00"><title>Position 14: 14.6%</title></rect><text x="432.0" y="116" text-anchor="middle" class="axis">14</text><rect x="448.0" y="7.4" width="30.0" height="92.6" rx="2" fill="#003399" fill-opacity="0.97"><title>Position 15: 14.1%</title></rect><text x="464.0" y="116" text-anchor="middle" class="axis">15</text><rect x="480.0" y="14.7" width="30.0" height="85.3" rx="2" fill="#003399" fill-opacity="0.92"><title>Position 16: 13.0%</title></rect><text x="496.0" y="116" text-anchor="middle" class="axis">16</text><rect x="512.0" y="36.6" width="30.0" height="63.4" rx="2" fill="#003399" fill-opacity="0.76"><title>Position 17: 9.7%</title></rect><text x="528.0" y="116" text-anchor="middle" class="axis">17</text><rect x="544.0" y="54.4" width="30.0" height="45.6" rx="2" fill="#003399" fill-opacity="0.63"><title>Position 18: 6.9%</title></rect><text x="560.0" y="116" text-anchor="middle" class="axis">18</text><rect x="576.0" y="69.9" width="30.0" height="30.1" rx="2" fill="#003399" fill-opacity="0.52"><title>Position 19: 4.6%</title></rect><text x="592.0" y="116" text-anchor="middle" class="axis">19</text><rect x="608.0" y="89.9" width="30.0" height="10.1" rx="2" fill="#003399" fill-opacity="0.37"><title>Position 20: 1.5%</title></rect><text x="624.0" y="116" text-anchor="middle" class="axis">20</text></svg>
-  <p class="note">How often Everton finishes in each position across 8,000 simulated seasons. Darker = more likely.</p>
-
-  <h2>Remaining fixtures — win / draw / loss</h2>
-  <div class="scroll"><table>
-    <thead><tr><th class="t">Matchday</th><th class="t">Fixture</th><th>Win</th><th>Draw</th><th>Loss</th></tr></thead>
-    <tbody><tr><td class="t">MD18</td><td class="t">vs Manchester City</td><td>24%</td><td>26%</td><td>50%</td></tr><tr><td class="t">MD19</td><td class="t">at Leeds United</td><td>19%</td><td>27%</td><td>54%</td></tr><tr><td class="t">MD20</td><td class="t">vs Aston Villa</td><td>31%</td><td>27%</td><td>42%</td></tr><tr><td class="t">MD21</td><td class="t">at Coventry City</td><td>36%</td><td>28%</td><td>36%</td></tr><tr><td class="t">MD22</td><td class="t">vs Brentford</td><td>31%</td><td>29%</td><td>40%</td></tr><tr><td class="t">MD23</td><td class="t">at Liverpool</td><td>18%</td><td>25%</td><td>56%</td></tr><tr><td class="t">MD24</td><td class="t">vs Newcastle United</td><td>33%</td><td>28%</td><td>39%</td></tr><tr><td class="t">MD25</td><td class="t">vs Leeds United</td><td>33%</td><td>31%</td><td>36%</td></tr><tr><td class="t">MD26</td><td class="t">at Sunderland</td><td>32%</td><td>32%</td><td>36%</td></tr><tr><td class="t">MD27</td><td class="t">vs Nottingham Forest</td><td>38%</td><td>30%</td><td>32%</td></tr><tr><td class="t">MD28</td><td class="t">at Manchester City</td><td>14%</td><td>22%</td><td>64%</td></tr><tr><td class="t">MD29</td><td class="t">at Manchester United</td><td>24%</td><td>25%</td><td>50%</td></tr><tr><td class="t">MD30</td><td class="t">vs Tottenham Hotspur</td><td>39%</td><td>31%</td><td>31%</td></tr><tr><td class="t">MD31</td><td class="t">at Crystal Palace</td><td>31%</td><td>27%</td><td>41%</td></tr><tr><td class="t">MD32</td><td class="t">vs Bournemouth</td><td>33%</td><td>28%</td><td>39%</td></tr><tr><td class="t">MD33</td><td class="t">vs Brighton</td><td>25%</td><td>28%</td><td>47%</td></tr><tr><td class="t">MD34</td><td class="t">at Fulham</td><td>30%</td><td>30%</td><td>40%</td></tr><tr><td class="t">MD35</td><td class="t">vs Hull City</td><td>46%</td><td>29%</td><td>25%</td></tr><tr><td class="t">MD36</td><td class="t">at Chelsea</td><td>22%</td><td>25%</td><td>54%</td></tr><tr><td class="t">MD37</td><td class="t">vs Arsenal</td><td>21%</td><td>29%</td><td>50%</td></tr><tr><td class="t">MD38</td><td class="t">at Ipswich Town</td><td>39%</td><td>29%</td><td>32%</td></tr></tbody>
-  </table></div>
-  <p class="note">Per-match probabilities from the same Poisson + Dixon-Coles model behind the simulator. Home advantage and opponent strength are both priced in.</p>
-
+  <section class="card"><h2>Everton's chances</h2>
+    <div class="line"><span>Win the title</span><b>0.0%</b></div>
+    <div class="line"><span>Finish in the top four</span><b>0.0%</b></div>
+    <div class="line"><span>Finish in the top seven</span><b>0.6%</b></div>
+    <div class="line"><span>Go down</span><b>13.1%</b></div>
+  </section>
+  <section class="card"><h2>Where they finish</h2>
+  <div class="bars" role="img" aria-label="Most likely finish 14th, 15%"><i style="height:0.0%;opacity:0.35" title="1st: 0.0%"></i><i style="height:0.0%;opacity:0.35" title="2nd: 0.0%"></i><i style="height:0.1%;opacity:0.35" title="3rd: 0.0%"></i><i style="height:0.1%;opacity:0.35" title="4th: 0.0%"></i><i style="height:0.1%;opacity:0.35" title="5th: 0.0%"></i><i style="height:1.4%;opacity:0.36" title="6th: 0.2%"></i><i style="height:2.3%;opacity:0.37" title="7th: 0.3%"></i><i style="height:5.0%;opacity:0.38" title="8th: 0.7%"></i><i style="height:12.9%;opacity:0.43" title="9th: 1.9%"></i><i style="height:25.5%;opacity:0.52" title="10th: 3.7%"></i><i style="height:45.3%;opacity:0.64" title="11th: 6.6%"></i><i style="height:65.7%;opacity:0.78" title="12th: 9.6%"></i><i style="height:85.4%;opacity:0.90" title="13th: 12.5%"></i><i style="height:100.0%;opacity:1.00" title="14th: 14.6%"></i><i style="height:96.4%;opacity:0.98" title="15th: 14.1%"></i><i style="height:88.9%;opacity:0.93" title="16th: 13.0%"></i><i style="height:66.0%;opacity:0.78" title="17th: 9.7%"></i><i style="height:47.5%;opacity:0.66" title="18th: 6.9%"></i><i style="height:31.3%;opacity:0.55" title="19th: 4.6%"></i><i style="height:10.5%;opacity:0.42" title="20th: 1.5%"></i></div><div class="ends" aria-hidden="true"><span>1st</span><span>10th</span><span>20th</span></div>
+  <p class="note">A taller bar is a more likely finish.</p></section>
+  <section class="card"><h2>Matches still to count</h2>
+  <div class="key" aria-hidden="true"><span><i class="w"></i>Win %</span><span><i class="d"></i>Draw</span><span><i class="l"></i>Lose</span></div>
+  <div class="fx"><p>Manchester City at home<span>Matchday 18</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:24">24</span><span class="d" style="flex:26">26</span><span class="l" style="flex:50">50</span></div><span class="sr">Win 24%, draw 26%, lose 50%</span></div><div class="fx"><p>Leeds United away<span>Matchday 19</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:19">19</span><span class="d" style="flex:27">27</span><span class="l" style="flex:54">54</span></div><span class="sr">Win 19%, draw 27%, lose 54%</span></div><div class="fx"><p>Aston Villa at home<span>Matchday 20</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:31">31</span><span class="d" style="flex:27">27</span><span class="l" style="flex:42">42</span></div><span class="sr">Win 31%, draw 27%, lose 42%</span></div><div class="fx"><p>Coventry City away<span>Matchday 21</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:36">36</span><span class="d" style="flex:28">28</span><span class="l" style="flex:36">36</span></div><span class="sr">Win 36%, draw 28%, lose 36%</span></div><div class="fx"><p>Brentford at home<span>Matchday 22</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:31">31</span><span class="d" style="flex:29">29</span><span class="l" style="flex:40">40</span></div><span class="sr">Win 31%, draw 29%, lose 40%</span></div><div class="fx"><p>Liverpool away<span>Matchday 23</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:18">18</span><span class="d" style="flex:26">26</span><span class="l" style="flex:56">56</span></div><span class="sr">Win 18%, draw 26%, lose 56%</span></div><div class="fx"><p>Newcastle United at home<span>Matchday 24</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:33">33</span><span class="d" style="flex:28">28</span><span class="l" style="flex:39">39</span></div><span class="sr">Win 33%, draw 28%, lose 39%</span></div><div class="fx"><p>Leeds United at home<span>Matchday 25</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:33">33</span><span class="d" style="flex:31">31</span><span class="l" style="flex:36">36</span></div><span class="sr">Win 33%, draw 31%, lose 36%</span></div><div class="fx"><p>Sunderland away<span>Matchday 26</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:32">32</span><span class="d" style="flex:32">32</span><span class="l" style="flex:36">36</span></div><span class="sr">Win 32%, draw 32%, lose 36%</span></div><div class="fx"><p>Nottingham Forest at home<span>Matchday 27</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:38">38</span><span class="d" style="flex:30">30</span><span class="l" style="flex:32">32</span></div><span class="sr">Win 38%, draw 30%, lose 32%</span></div><div class="fx"><p>Manchester City away<span>Matchday 28</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:14">14</span><span class="d" style="flex:22">22</span><span class="l" style="flex:64">64</span></div><span class="sr">Win 14%, draw 22%, lose 64%</span></div><div class="fx"><p>Manchester United away<span>Matchday 29</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:24">24</span><span class="d" style="flex:26">26</span><span class="l" style="flex:50">50</span></div><span class="sr">Win 24%, draw 26%, lose 50%</span></div><div class="fx"><p>Tottenham Hotspur at home<span>Matchday 30</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:39">39</span><span class="d" style="flex:30">30</span><span class="l" style="flex:31">31</span></div><span class="sr">Win 39%, draw 30%, lose 31%</span></div><div class="fx"><p>Crystal Palace away<span>Matchday 31</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:31">31</span><span class="d" style="flex:28">28</span><span class="l" style="flex:41">41</span></div><span class="sr">Win 31%, draw 28%, lose 41%</span></div><div class="fx"><p>Bournemouth at home<span>Matchday 32</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:33">33</span><span class="d" style="flex:28">28</span><span class="l" style="flex:39">39</span></div><span class="sr">Win 33%, draw 28%, lose 39%</span></div><div class="fx"><p>Brighton at home<span>Matchday 33</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:25">25</span><span class="d" style="flex:28">28</span><span class="l" style="flex:47">47</span></div><span class="sr">Win 25%, draw 28%, lose 47%</span></div><div class="fx"><p>Fulham away<span>Matchday 34</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:30">30</span><span class="d" style="flex:30">30</span><span class="l" style="flex:40">40</span></div><span class="sr">Win 30%, draw 30%, lose 40%</span></div><div class="fx"><p>Hull City at home<span>Matchday 35</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:46">46</span><span class="d" style="flex:29">29</span><span class="l" style="flex:25">25</span></div><span class="sr">Win 46%, draw 29%, lose 25%</span></div><div class="fx"><p>Chelsea away<span>Matchday 36</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:22">22</span><span class="d" style="flex:24">24</span><span class="l" style="flex:54">54</span></div><span class="sr">Win 22%, draw 24%, lose 54%</span></div><div class="fx"><p>Arsenal at home<span>Matchday 37</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:21">21</span><span class="d" style="flex:29">29</span><span class="l" style="flex:50">50</span></div><span class="sr">Win 21%, draw 29%, lose 50%</span></div><div class="fx"><p>Ipswich Town away<span>Matchday 38</span></p><div class="split" aria-hidden="true"><span class="w" style="flex:39">39</span><span class="d" style="flex:29">29</span><span class="l" style="flex:32">32</span></div><span class="sr">Win 39%, draw 29%, lose 32%</span></div>
+  <p class="note">Results go in every Monday, so a match played since then still shows here.</p></section>
+  </main>
   <footer>
-    <a href="https://plsimulation.netlify.app/">← Run the full simulator</a> · <a href="https://plsimulation.netlify.app/">title &amp; relegation odds for all 20 clubs</a>
+    <a href="/">Run the full simulator</a>
+    <p class="note">Unofficial. Not connected to the Premier League or any club. Chances are estimates, not advice.</p>
   </footer>
 </div>
 </body>

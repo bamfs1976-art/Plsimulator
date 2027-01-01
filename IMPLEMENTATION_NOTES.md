@@ -100,3 +100,15 @@ added to the committed file) plus a README sentence.
 - **model.json schema versioning/changelog** (audit "cross-app
   opportunity"): not in scope for this pass; all changes to the bundle
   were strictly additive (`results`, `ledger`, corrected `DC_RHO`).
+
+## House style and one-page Home (1 January 2027)
+
+The page now shares Gameweek Edge's look. Home answers the season on one page: the predicted table as shirts on a pitch, one big number, then the next matchday, what the last round changed, the three races and the model's record. Detail is one tap down.
+
+- **No model change.** With the same seed, all 20 clubs' position counts, points totals and points spread match the old page exactly over 10,000 seasons.
+- **Home and Table read the same run**, so they can't disagree.
+- **Next matchday** comes from `fixture_dates`, which the page didn't use before. Matches played since the Monday job are counted and named as missing.
+- **Movement and the title race chart are worked out in the page** from results. They no longer use `odds_history`: `tools/snapshot_history.py` simulates from matchday 1 and ignores points already won, so on 28 December it had Hull at 44.6% to go down against 2.8% in the table. That script is unchanged and still feeds Gameweek Edge. Fixing it needs the owner's yes.
+- **The default share card** now reads `stakes`, which does count results.
+- **The font is served from here.** Google Fonts no longer sees visitors' addresses.
+- Club pages are restyled in `tools/build_clubs.py`. Their JSON is unchanged.

@@ -1,6 +1,6 @@
 /* Generate the app icon + logo set from one vector source.
  *
- * The mark: the brand blue->purple gradient with a bold "PL" monogram
+ * The mark: pitch green with a bold "PL" monogram
  * (drawn as vector strokes, so it needs no font) sitting over a subtle
  * distribution-histogram accent — a nod to the finishing-position charts
  * the simulator is built around. Rendered to PNG through the pre-installed
@@ -17,12 +17,12 @@ import { fileURLToPath } from "node:url";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
 
-/* Diagonal brand gradient (matches --grad in index.html). */
+/* One flat green, the same as the pitch on Home. */
 function grad(id) {
   return `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2456b8"/>
-      <stop offset="0.5" stop-color="#2a78d6"/>
-      <stop offset="1" stop-color="#6c56c9"/>
+      <stop offset="0" stop-color="#0b5a33"/>
+      <stop offset="0.5" stop-color="#0b5a33"/>
+      <stop offset="1" stop-color="#0b5a33"/>
     </linearGradient>`;
 }
 
@@ -64,12 +64,12 @@ function iconSVG(size, { radius = 0, accent = true } = {}) {
 }
 
 /* Horizontal logo lockup: the tile mark + wordmark. Uses the app's font
-   stack (Bricolage Grotesque where available). */
+   stack (Inter where available). */
 function logoSVG({ w = 760, h = 200, dark = false } = {}) {
   const tile = 152, pad = 24, tx = pad, ty = (h - tile) / 2;
-  const text1 = dark ? "#fff" : "#1a1a19";
-  const text2 = dark ? "#c3c2b7" : "#55544e";
-  const bg = dark ? "#1a1a19" : "#ffffff";
+  const text1 = dark ? "#fff" : "#10171e";
+  const text2 = dark ? "#c3c2b7" : "#4a5763";
+  const bg = dark ? "#10171e" : "#ffffff";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
     <defs>${grad("gl")}</defs>
     <rect width="${w}" height="${h}" fill="${bg}"/>
@@ -79,7 +79,7 @@ function logoSVG({ w = 760, h = 200, dark = false } = {}) {
         <g>${markGroup({ accent: true })}</g>
       </svg>
     </g>
-    <g font-family="'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <g font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
       <text x="${tx + tile + 28}" y="${h / 2 - 8}" font-size="46" font-weight="800" fill="${text1}" letter-spacing="-1">Premier League</text>
       <text x="${tx + tile + 28}" y="${h / 2 + 40}" font-size="30" font-weight="600" fill="${text2}" letter-spacing="-0.5">2026/27 Simulator</text>
     </g>
