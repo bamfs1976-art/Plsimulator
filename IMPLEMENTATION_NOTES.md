@@ -122,3 +122,22 @@ The page now shares Gameweek Edge's look. Home answers the season on one page: t
 - **The 23 in-season entries from 24 August to 28 December were rebuilt** with `tools/rebuild_history.py`. Each uses the ratings saved that day and the results dated before it. The seven pre-season entries were right already and are unchanged.
 - **The rebuild is a reconstruction.** The results feed had stalled for much of the autumn, so the model of the day didn't know all of these results. The originals stay in the git history.
 - **Checks, set first at 3 points:** the saved ratings reproduce every old entry (worst 1.6 out). Where a week's own `stakes` used the same results, the rebuilt odds match them (worst 0.6 out).
+
+## Expected goals import (January 2027)
+
+`tools/build_xg.py` crashed on scores written as "3.0", and the weekly job
+only printed a line about it, so 2026/27 ran on goals alone. The source had
+also stalled at matchday 10. Now:
+
+- Scores parse in either format.
+- Matches the source lacks are filled from FPL's `event/N/live` feed. The two
+  latest gameweeks are read again each run, because FPL can revise them.
+- A match is left out and named, never guessed, if a club played twice in
+  that gameweek, a player with xG has since changed clubs, or a team's total
+  is more than 1.5 away from what the other side is marked as conceding.
+- A failed source never removes a match already saved.
+- The weekly run shows a warning when finished matches lack xG, and
+  `freshness.py` fails when xG is more than 20 matches behind. The weekly
+  job itself still publishes, using goals for the gaps.
+
+`tools/backtest_xg.py` is the forecast test. Results are in `README.md`.
