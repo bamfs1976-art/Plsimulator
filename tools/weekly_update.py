@@ -206,13 +206,15 @@ def main():
                 print(f"::error::Stale results: {p}")
             sys.exit(1)
 
-    # Refresh team-xG files (best effort - a vaastav outage must not
-    # break the weekly refit; the fit falls back to goals-only).
-    try:
-        subprocess.run([sys.executable, "tools/build_xg.py", *seasons[-2:]],
-                       check=True, timeout=600)
-    except Exception as exc:  # noqa: BLE001
-        print(f"xG refresh skipped: {exc}")
+    # Refresh team-xG files (best effort - an outage must not break the
+    # weekly refit; matches without xG fall back to goals). One season at a
+    # time, so a fault in one can't stop the other.
+    for args in ([seasons[-2]], [seasons[-1], "--current"]):
+        try:
+            subprocess.run([sys.executable, "tools/build_xg.py", *args],
+                           check=True, timeout=600)
+        except Exception as exc:  # noqa: BLE001
+            print(f"::warning::xG refresh skipped for {args[0]}: {exc}")
 
     # Refresh the market-odds benchmark files (best effort - a missing
     # package or mirror outage must not break the weekly refit).
