@@ -7,11 +7,14 @@
  * so the output is deterministic for a given model.json.
  *
  * Usage:
- *   npm i -D playwright-core        # once (or rely on a pre-installed browser)
+ *   npm i --no-save --no-package-lock playwright-core   # once
  *   node tools/build_og.mjs
  *
+ * The weekly workflow runs this after the refit. The font comes from fonts/,
+ * so the picture looks the same on a machine without Inter installed.
+ *
  * The browser is located via PLAYWRIGHT_BROWSERS_PATH (falling back to
- * /opt/pw-browsers) or PLAYWRIGHT_CHROMIUM_EXECUTABLE. The committed
+ * /opt/pw-browsers), PLAYWRIGHT_CHROMIUM_EXECUTABLE or an installed Chrome. The committed
  * og-default.png is the artifact that ships; this tool refreshes it.
  */
 import fs from "node:fs";
@@ -20,6 +23,7 @@ import { fileURLToPath } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
+const FONT = "fonts/inter-latin-ext-wght-normal.woff2";
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 function fmtDate(iso) {
@@ -65,11 +69,11 @@ function buildData() {
 function findBrowser() {
   if (process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE) return process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE;
   const base = process.env.PLAYWRIGHT_BROWSERS_PATH || "/opt/pw-browsers";
-  if (!fs.existsSync(base)) return null;
-  const dir = fs.readdirSync(base).find(d => d.startsWith("chromium-") && !d.includes("headless"));
-  if (!dir) return null;
-  const exe = path.join(base, dir, "chrome-linux", "chrome");
-  return fs.existsSync(exe) ? exe : null;
+  const dir = fs.existsSync(base) &&
+    fs.readdirSync(base).find(d => d.startsWith("chromium-") && !d.includes("headless"));
+  const found = [dir && path.join(base, dir, "chrome-linux", "chrome"),
+    "/usr/bin/google-chrome", "/usr/bin/chromium"];
+  return found.find(p => p && fs.existsSync(p)) || null;
 }
 
 async function main() {
@@ -89,13 +93,19 @@ async function main() {
   const browser = await chromium.launch({ executablePath, headless: true });
   try {
     const page = await browser.newPage();
-    const html = `<!doctype html><meta charset="utf-8"><canvas id="c" width="1200" height="630"></canvas>` +
+    const font = fs.readFileSync(path.join(ROOT, FONT)).toString("base64");
+    const html = `<!doctype html><meta charset="utf-8">` +
+      `<style>@font-face{font-family:Inter;font-weight:100 900;src:url(data:font/woff2;base64,${font})}</style><canvas id="c" width="1200" height="630"></canvas>` +
       `<script>${renderer}</script>` +
-      `<script>window.__DATA=${JSON.stringify(data)};` +
-      `window.PLShareCard.draw(document.getElementById('c').getContext('2d'), window.__DATA);` +
-      `window.__png=document.getElementById('c').toDataURL('image/png');</script>`;
+      `<script>window.__DATA=${JSON.stringify(data)};</script>`;
     await page.setContent(html, { waitUntil: "load" });
-    const dataUrl = await page.evaluate(() => window.__png);
+    const dataUrl = await page.evaluate(async () => {
+      const faces = await document.fonts.load("600 24px Inter");
+      if (!faces.length) throw new Error("the Inter font did not load");
+      const c = document.getElementById("c");
+      window.PLShareCard.draw(c.getContext("2d"), window.__DATA);
+      return c.toDataURL("image/png");
+    });
     const b64 = dataUrl.replace(/^data:image\/png;base64,/, "");
     const out = path.join(ROOT, "og-default.png");
     fs.writeFileSync(out, Buffer.from(b64, "base64"));

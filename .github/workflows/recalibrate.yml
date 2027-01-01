@@ -31,11 +31,19 @@ jobs:
       - name: Run the test suite
         run: python3 -m unittest discover tests
 
+      # Best effort: a picture that fails to draw must not hold back the
+      # ratings. The old one stays and the run shows a warning.
+      - name: Redraw the share picture
+        run: |
+          npm i --no-save --no-package-lock --ignore-scripts playwright-core@1.56.1 \
+            && node tools/build_og.mjs \
+            || echo "::warning::The share picture was not redrawn, so it shows an older date"
+
       - name: Commit and push if anything changed
         run: |
           git config user.name "plsim-recalibrate[bot]"
           git config user.email "actions@github.com"
-          git add data teams_calibrated.json index.html model.json clubs sitemap.xml
+          git add data teams_calibrated.json index.html model.json clubs sitemap.xml og-default.png
           if git diff --cached --quiet; then
             echo "no changes this week"
           else

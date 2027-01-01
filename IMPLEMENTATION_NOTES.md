@@ -141,3 +141,10 @@ also stalled at matchday 10. Now:
   job itself still publishes, using goals for the gaps.
 
 `tools/backtest_xg.py` is the forecast test. Results are in `README.md`.
+
+## Share picture (January 2027)
+
+The weekly workflow now redraws `og-default.png` after the refit. Before, it
+was drawn by hand and fell behind the site. `tools/build_og.mjs` loads Inter
+from `fonts/` and stops if the font fails. If drawing fails, the ratings still
+publish, the old picture stays and the run shows a warning.

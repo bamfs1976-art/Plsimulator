@@ -256,8 +256,8 @@ def main():
 
     # Regenerate the SEO surfaces from the fresh bundle: the per-club
     # routes and the sitemap (best effort - a static-page glitch must
-    # never break the weekly refit). The Open Graph image needs a
-    # headless browser, so it is regenerated out of band, not here.
+    # never break the weekly refit). The share picture needs a
+    # browser, so the workflow redraws it in its own step after this.
     for step in (["tools/build_clubs.py"], ["tools/build_sitemap.py"]):
         try:
             subprocess.run([sys.executable, *step], check=True, timeout=600)
